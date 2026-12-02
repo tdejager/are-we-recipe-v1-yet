@@ -1,8 +1,8 @@
-total_feedstocks = 30856
-recipe_v1_count = 9341
-meta_yaml_count = 21515
+total_feedstocks = 30864
+recipe_v1_count = 9363
+meta_yaml_count = 21501
 unknown_count = 0
-last_updated = "2026-12-01T18:25:26.492814249+00:00"
+last_updated = "2026-12-02T23:41:04.826197532+00:00"
 
 [feedstock_states."$c_stdlib_stub-feedstock"]
 recipe_type = "meta_yaml"
@@ -13322,9 +13322,23 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 1498
 
 [feedstock_states.bat-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 265210
+
+[feedstock_states.bat-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["dbast"]
+date = "2026-12-02T10:42:34Z"
+commit_sha = "865de7744fce0151294cfbae12c31757bc59f292"
+
+[feedstock_states.bat-feedstock.recipe_commit_cache]
+sha = "865de7744fce0151294cfbae12c31757bc59f292"
+message = "Fix linux-ppc64le build, convert to the v1 recipe, enable more platforms"
+date = "2026-12-02T10:42:34Z"
+author_login = "dbast"
+author_name = "Daniel Bast"
+author_email = "2790401+dbast@users.noreply.github.com"
 
 [feedstock_states.batanalysis-feedstock]
 recipe_type = "meta_yaml"
@@ -13806,6 +13820,24 @@ downloads = 326
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 2671
+
+[feedstock_states.beamfeat-feedstock]
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
+
+[feedstock_states.beamfeat-feedstock.attribution]
+contribution_type = "new_feedstock"
+contributors = ["LD-Shell"]
+date = "2026-12-02T09:49:54Z"
+commit_sha = "81b216b7491c6b5f7cb9223e2bb808b30287ab10"
+
+[feedstock_states.beamfeat-feedstock.recipe_commit_cache]
+sha = "81b216b7491c6b5f7cb9223e2bb808b30287ab10"
+message = "Initial feedstock commit with conda-smithy 2026.11.6."
+date = "2026-12-02T09:49:54Z"
+author_login = "conda-forge-admin"
+author_name = "conda-forge-admin"
+author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.beamfit-feedstock]
 recipe_type = "meta_yaml"
@@ -14657,14 +14689,6 @@ contribution_type = "conversion"
 contributors = ["duncanmmacleod"]
 date = "2026-12-01T13:56:33Z"
 commit_sha = "be714c23b402caa4f8b1f7173991d725d13bf9bb"
-
-[feedstock_states.bilby-feedstock.recipe_commit_cache]
-sha = "be714c23b402caa4f8b1f7173991d725d13bf9bb"
-message = "recipe: convert to v1 recipe.yaml"
-date = "2026-12-01T13:56:33Z"
-author_login = "duncanmmacleod"
-author_name = "Duncan Macleod"
-author_email = "macleoddm@cardiff.ac.uk"
 
 [feedstock_states."bilby.cython-feedstock"]
 recipe_type = "meta_yaml"
@@ -17284,6 +17308,24 @@ commit_sha = "52150027a6dacda267d071a3c607bfaaf10bce58"
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 132373
+
+[feedstock_states.bshoshany-thread-pool-feedstock]
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
+
+[feedstock_states.bshoshany-thread-pool-feedstock.attribution]
+contribution_type = "new_feedstock"
+contributors = ["bshoshany"]
+date = "2026-12-01T21:21:22Z"
+commit_sha = "4aff179831106fa7ce38190f3afa406526fcf9bc"
+
+[feedstock_states.bshoshany-thread-pool-feedstock.recipe_commit_cache]
+sha = "4aff179831106fa7ce38190f3afa406526fcf9bc"
+message = "Initial feedstock commit with conda-smithy 2026.11.6."
+date = "2026-12-01T21:21:22Z"
+author_login = "conda-forge-admin"
+author_name = "conda-forge-admin"
+author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.bson-feedstock]
 recipe_type = "meta_yaml"
@@ -28123,9 +28165,23 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 9447
 
 [feedstock_states.cplot-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 934
+
+[feedstock_states.cplot-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["ocefpaf"]
+date = "2026-12-02T10:55:13Z"
+commit_sha = "fceb336f8cd3809ca5528d68f79ebde20a0f90d8"
+
+[feedstock_states.cplot-feedstock.recipe_commit_cache]
+sha = "fceb336f8cd3809ca5528d68f79ebde20a0f90d8"
+message = "v1"
+date = "2026-12-02T10:55:13Z"
+author_login = "ocefpaf"
+author_name = "Filipe Fernandes"
+author_email = "ocefpaf@gmail.com"
 
 [feedstock_states.cpnest-feedstock]
 recipe_type = "meta_yaml"
@@ -32196,6 +32252,10 @@ contribution_type = "new_feedstock"
 contributors = ["shermansiu"]
 date = "2025-09-22T10:39:12Z"
 commit_sha = "8d08b945853b112082fe6c1fc8cb2a903014a634"
+
+[feedstock_states.dask-array-feedstock]
+recipe_type = "meta_yaml"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 
 [feedstock_states.dask-awkward-feedstock]
 recipe_type = "recipe_v1"
@@ -50063,14 +50123,55 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 2648
 
 [feedstock_states.fiftyone-brain-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 4455
 
+[feedstock_states.fiftyone-brain-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["p-vdp"]
+date = "2026-12-01T19:55:14Z"
+commit_sha = "8fde0b2301ccb775157845fa7c63a6a752f514c0"
+
+[feedstock_states.fiftyone-brain-feedstock.recipe_commit_cache]
+sha = "8fde0b2301ccb775157845fa7c63a6a752f514c0"
+message = "chore: convert recipe to v1 & -rendered with conda-smithy 2026.11.6 and conda-forge-pinning 2026.12.01.14.42.2"
+date = "2026-12-01T19:55:14Z"
+author_name = "conda-forge-webservices[bot]"
+author_email = "91080706+conda-forge-webservices[bot]@users.noreply.github.com"
+
 [feedstock_states.fiftyone-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 4453
+
+[feedstock_states.fiftyone-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["p-vdp"]
+date = "2026-12-02T18:33:16Z"
+commit_sha = "a48390066dae07454ff716de091df5709e873a79"
+
+[feedstock_states.fiftyone-feedstock.recipe_commit_cache]
+sha = "a48390066dae07454ff716de091df5709e873a79"
+message = """
+Convert fiftyone-feedstock to v1 feedstock and enable automerge (#26)
+
+* Convert to v1 feedstock and use pixi as conda install tool
+
+* MNT: Re-rendered with conda-smithy 2026.11.6 and conda-forge-pinning 2026.12.02.09.40.03
+
+Other tools:
+- conda-build 26.9.1
+- rattler-build 0.81.0
+- rattler-build-conda-compat 1.4.24
+
+* Convert feedstock to v1 recipe format
+
+* Update recipe.yaml python_version"""
+date = "2026-12-02T18:33:16Z"
+author_login = "p-vdp"
+author_name = "Peter Von der Porten"
+author_email = "peter@corbelspatial.com"
 
 [feedstock_states.fig2dev-feedstock]
 recipe_type = "meta_yaml"
@@ -51336,6 +51437,24 @@ commit_sha = "212dc4640cc0bde12f6eb9462d22cc7a0a7c2218"
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 6356
+
+[feedstock_states.flashinfer-python-feedstock]
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
+
+[feedstock_states.flashinfer-python-feedstock.attribution]
+contribution_type = "new_feedstock"
+contributors = ["shermansiu"]
+date = "2026-12-02T20:03:46Z"
+commit_sha = "00eb9e5928d06f318c1ea62cb638ae457d364293"
+
+[feedstock_states.flashinfer-python-feedstock.recipe_commit_cache]
+sha = "00eb9e5928d06f318c1ea62cb638ae457d364293"
+message = "Initial feedstock commit with conda-smithy 2026.11.6."
+date = "2026-12-02T20:03:46Z"
+author_login = "conda-forge-admin"
+author_name = "conda-forge-admin"
+author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.flashtext-feedstock]
 recipe_type = "meta_yaml"
@@ -54772,9 +54891,23 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 48853
 
 [feedstock_states.fsleyes-plugin-mrs-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 36733
+
+[feedstock_states.fsleyes-plugin-mrs-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["VKarlaftis"]
+date = "2026-12-02T21:44:29Z"
+commit_sha = "c9bd08f022ffc86915477dad5ad65b90058a3ba6"
+
+[feedstock_states.fsleyes-plugin-mrs-feedstock.recipe_commit_cache]
+sha = "c9bd08f022ffc86915477dad5ad65b90058a3ba6"
+message = "MNT: updated recipe to rattler-build"
+date = "2026-12-02T21:44:29Z"
+author_login = "VKarlaftis"
+author_name = "Vasilis Karlaftis"
+author_email = "vasilis.karlaftis@ndcn.ox.ac.uk"
 
 [feedstock_states.fsleyes-props-feedstock]
 recipe_type = "meta_yaml"
@@ -56793,9 +56926,23 @@ date = "2026-09-24T14:07:35Z"
 commit_sha = "5794c376c0f2458af7cd8395a40e09bd84b3de93"
 
 [feedstock_states.geoarrow-c-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 225112
+
+[feedstock_states.geoarrow-c-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["paleolimbot"]
+date = "2026-11-27T15:58:49Z"
+commit_sha = "8815c97a9afa8d2044f7923f4d187b7177ae4299"
+
+[feedstock_states.geoarrow-c-feedstock.recipe_commit_cache]
+sha = "8815c97a9afa8d2044f7923f4d187b7177ae4299"
+message = "feat(recipe): add libgeoarrow-c output"
+date = "2026-11-27T15:58:49Z"
+author_login = "paleolimbot"
+author_name = "Dewey Dunnington"
+author_email = "dewey@dunnington.ca"
 
 [feedstock_states.geoarrow-pyarrow-feedstock]
 recipe_type = "meta_yaml"
@@ -72040,9 +72187,22 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 4685
 
 [feedstock_states.ipython_pygments_lexers-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 13200040
+
+[feedstock_states.ipython_pygments_lexers-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["conda-forge-webservices[bot]"]
+date = "2026-11-30T10:47:28Z"
+commit_sha = "3adeb5ee4665e1d2afedebc11fd8427e954744b6"
+
+[feedstock_states.ipython_pygments_lexers-feedstock.recipe_commit_cache]
+sha = "3adeb5ee4665e1d2afedebc11fd8427e954744b6"
+message = "chore: convert recipe to v1 & -rendered with conda-smithy 2026.11.6 and conda-forge-pinning 2026.11.30.01.20.5"
+date = "2026-11-30T10:47:28Z"
+author_name = "conda-forge-webservices[bot]"
+author_email = "91080706+conda-forge-webservices[bot]@users.noreply.github.com"
 
 [feedstock_states.ipython_unittest-feedstock]
 recipe_type = "meta_yaml"
@@ -72317,14 +72477,6 @@ contributors = [
 ]
 date = "2026-11-30T17:43:23Z"
 commit_sha = "a36b78b9d01240ff1eb9aab9101f3fa0e5eb93a7"
-
-[feedstock_states.isaaclab-feedstock.recipe_commit_cache]
-sha = "a36b78b9d01240ff1eb9aab9101f3fa0e5eb93a7"
-message = "Initial feedstock commit with conda-smithy 2026.11.6."
-date = "2026-11-30T17:43:23Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.isabelle-client-feedstock]
 recipe_type = "meta_yaml"
@@ -73030,9 +73182,23 @@ date = "2026-05-12T14:01:48Z"
 commit_sha = "03d7fbff7be159a5a13a53f45dbac11c2c0e46a9"
 
 [feedstock_states.jalali-core-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 1028
+
+[feedstock_states.jalali-core-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["ocefpaf"]
+date = "2026-12-02T14:43:12Z"
+commit_sha = "6db472227ae7f4740e7acfea730e02868091898a"
+
+[feedstock_states.jalali-core-feedstock.recipe_commit_cache]
+sha = "6db472227ae7f4740e7acfea730e02868091898a"
+message = "v1"
+date = "2026-12-02T14:43:12Z"
+author_login = "ocefpaf"
+author_name = "Filipe Fernandes"
+author_email = "ocefpaf@gmail.com"
 
 [feedstock_states.jam-feedstock]
 recipe_type = "meta_yaml"
@@ -73678,13 +73844,6 @@ contribution_type = "conversion"
 contributors = ["jeongseok-meta"]
 date = "2026-11-25T16:42:43Z"
 commit_sha = "327b0c7c0851d07cc217d973351f78dabe222a8a"
-
-[feedstock_states.jemalloc-feedstock.recipe_commit_cache]
-sha = "327b0c7c0851d07cc217d973351f78dabe222a8a"
-message = "chore: convert recipe to v1 & -rendered with conda-smithy 2026.11.6 and conda-forge-pinning 2026.11.25.10.26.2"
-date = "2026-11-25T16:42:43Z"
-author_name = "conda-forge-webservices[bot]"
-author_email = "91080706+conda-forge-webservices[bot]@users.noreply.github.com"
 
 [feedstock_states.jenkinsapi-feedstock]
 recipe_type = "meta_yaml"
@@ -74407,38 +74566,6 @@ contribution_type = "conversion"
 contributors = ["marscher"]
 date = "2026-12-01T08:01:35Z"
 commit_sha = "4785b3475940297494ee87d6d67980abe4b52ced"
-
-[feedstock_states.jpype1-feedstock.recipe_commit_cache]
-sha = "4785b3475940297494ee87d6d67980abe4b52ced"
-message = """
-jpype1 v1.8.1, build with rattler-build (#67)
-
-* Build 1.8.1 with rattler-build (v1 recipe)
-
-Convert meta.yaml to recipe.yaml, kept in sync with project/conda_recipe/recipe.yaml in jpype-project/jpype, and switch conda_build_tool to rattler-build. Build with Ninja on all platforms. Drop jni_opt.patch, which meta.yaml no longer applied.
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-
-* MNT: Re-rendered with conda-smithy 2026.11.6 and conda-forge-pinning 2026.11.30.12.03.06
-
-Other tools:
-- conda-build 26.9.1
-- rattler-build 0.81.0
-- rattler-build-conda-compat 1.4.24
-
-* Use Ninja on unix only
-
-On Windows the compiler activation sets CMAKE_GENERATOR to Visual Studio together with CMAKE_GENERATOR_PLATFORM=x64; overriding only the generator made CMake fail with 'Generator Ninja does not support platform specification'. Windows keeps the Visual Studio generator, as with meta.yaml.
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-
----------
-
-Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"""
-date = "2026-12-01T08:01:35Z"
-author_login = "marscher"
-author_name = "Martin K. Scherer"
-author_email = "marscher@users.noreply.github.com"
 
 [feedstock_states.jq-feedstock]
 recipe_type = "recipe_v1"
@@ -83027,6 +83154,24 @@ downloads = 53871
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
 
+[feedstock_states.libausaxs-feedstock]
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
+
+[feedstock_states.libausaxs-feedstock.attribution]
+contribution_type = "new_feedstock"
+contributors = ["backmari"]
+date = "2026-12-02T18:58:49Z"
+commit_sha = "2de9f22ddcd25e0e3fd43cc3ebb43114285083fa"
+
+[feedstock_states.libausaxs-feedstock.recipe_commit_cache]
+sha = "2de9f22ddcd25e0e3fd43cc3ebb43114285083fa"
+message = "Initial feedstock commit with conda-smithy 2026.11.6."
+date = "2026-12-02T18:58:49Z"
+author_login = "conda-forge-admin"
+author_name = "conda-forge-admin"
+author_email = "chrisburr73+conda-forge-admin@gmail.com"
+
 [feedstock_states.libavif-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2026-07-03T05:51:49.535404812+00:00"
@@ -83089,9 +83234,32 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 1582
 
 [feedstock_states.libbson-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 141601
+
+[feedstock_states.libbson-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["Tobias-Fischer"]
+date = "2026-11-28T05:21:09Z"
+commit_sha = "85472a4bd5340436c8fd761904aa2a478ceb5efc"
+
+[feedstock_states.libbson-feedstock.recipe_commit_cache]
+sha = "85472a4bd5340436c8fd761904aa2a478ceb5efc"
+message = """
+Convert recipe to recipe.yaml (v1) and use pixi
+
+- Switch to rattler-build and drop meta.yaml
+- Rename bld.bat to build.bat
+- Use pixi as conda_install_tool
+- Check package contents and package THIRD_PARTY_NOTICES
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01BFDhmxkErB5FHioj3smEQb"""
+date = "2026-11-28T05:21:09Z"
+author_login = "claude"
+author_name = "Claude"
+author_email = "noreply@anthropic.com"
 
 [feedstock_states.libcaer-feedstock]
 recipe_type = "meta_yaml"
@@ -83142,9 +83310,37 @@ date = "2026-08-09T08:05:49Z"
 commit_sha = "6255f8e1b9e5cf79bdd207eda9fadbd8bef009c2"
 
 [feedstock_states.libcbor-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 1150500
+
+[feedstock_states.libcbor-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-01T08:38:10Z"
+commit_sha = "023fce630cd731c49c3bdc6074b75380406593dd"
+
+[feedstock_states.libcbor-feedstock.recipe_commit_cache]
+sha = "023fce630cd731c49c3bdc6074b75380406593dd"
+message = """
+feat: update to 0.15.0, convert to v1 recipe and build on Windows
+
+Upstream 0.15.0 fixes the CMake 4 configure failure that broke every build
+on this PR (0.10.2 declared an ancient cmake_minimum_required). It also
+supports MSVC shared builds, so drop the Windows skip: this makes the
+win-arm64 migration meaningful and adds win-64.
+
+- Convert meta.yaml to recipe.yaml, build with rattler-build + pixi
+- Add stdlib('c'); drop the unneeded C++ compiler, use ninja
+- Disable examples/tests in the build, build Release
+- Test: compile and run a CBOR round trip against the installed CMake
+  config, check pkg-config version, strict package_contents, and error on
+  overlinking/overdepending
+- Build linux-aarch64 and osx-arm64 natively"""
+date = "2026-12-01T08:38:10Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.libccd-feedstock]
 recipe_type = "meta_yaml"
@@ -84975,14 +85171,61 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 141106
 
 [feedstock_states.libmongoc-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 158008
 
+[feedstock_states.libmongoc-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["Tobias-Fischer"]
+date = "2026-11-28T04:53:13Z"
+commit_sha = "f1a50a87054e9044d06445c2d287506c1731c987"
+
+[feedstock_states.libmongoc-feedstock.recipe_commit_cache]
+sha = "f1a50a87054e9044d06445c2d287506c1731c987"
+message = """
+Update to 2.5.10 and convert recipe to recipe.yaml (v1)
+
+- Bump to 2.5.10 to match libbson 2.5.10 on conda-forge
+- Switch to rattler-build and drop meta.yaml
+- Use pkgconf instead of deprecated pkg-config
+- Refresh fix-static-dep.patch for 2.x
+- USE_SYSTEM_LIBBSON replaces removed ENABLE_BSON=SYSTEM
+- run_exports pinned on major (libmongoc2 is ABI-stable within 2.x)
+- Drop icu (unused) and the cmake<4 pin
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01BFDhmyvs6Vqx5ax1ssesti"""
+date = "2026-11-28T04:53:13Z"
+author_login = "Tobias-Fischer"
+author_name = "Tobias Fischer"
+author_email = "tobias.fischer@qut.edu.au"
+
 [feedstock_states.libmongocxx-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 8830
+
+[feedstock_states.libmongocxx-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["Tobias-Fischer"]
+date = "2026-12-01T21:57:30Z"
+commit_sha = "a13324a251dbb39be65238b42f0566708d294fa3"
+
+[feedstock_states.libmongocxx-feedstock.recipe_commit_cache]
+sha = "a13324a251dbb39be65238b42f0566708d294fa3"
+message = """
+Update to 4.6.2 and convert recipe to recipe.yaml (v1)
+
+- drop boost: BSONCXX_POLY_USE_BOOST no longer exists upstream
+- require libbson/libmongoc >=2.5.8 as needed by r4.6.x
+- rename bld.bat to build.bat and use rattler-build + pixi
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"""
+date = "2026-12-01T21:57:30Z"
+author_login = "Tobias-Fischer"
+author_name = "Tobias Fischer"
+author_email = "info@tobiasfischer.info"
 
 [feedstock_states.libmpack-lua-feedstock]
 recipe_type = "recipe_v1"
@@ -90054,6 +90297,24 @@ recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 70015
 
+[feedstock_states.luau-feedstock]
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
+
+[feedstock_states.luau-feedstock.attribution]
+contribution_type = "new_feedstock"
+contributors = ["Tobias-Fischer"]
+date = "2026-12-02T08:35:13Z"
+commit_sha = "d698e89970417981ef6286c4a0bb77668c07a87b"
+
+[feedstock_states.luau-feedstock.recipe_commit_cache]
+sha = "d698e89970417981ef6286c4a0bb77668c07a87b"
+message = "Initial feedstock commit with conda-smithy 2026.11.6."
+date = "2026-12-02T08:35:13Z"
+author_login = "conda-forge-admin"
+author_name = "conda-forge-admin"
+author_email = "chrisburr73+conda-forge-admin@gmail.com"
+
 [feedstock_states.lucent-pack-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2026-09-09T07:05:07.171261062+00:00"
@@ -92875,9 +93136,22 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 3065
 
 [feedstock_states.matplotlib-inline-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 53088043
+
+[feedstock_states.matplotlib-inline-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["Carreau"]
+date = "2026-11-30T10:48:06Z"
+commit_sha = "d9777ace81d42c199cf7e0ca9d7fe9e2e69a2215"
+
+[feedstock_states.matplotlib-inline-feedstock.recipe_commit_cache]
+sha = "d9777ace81d42c199cf7e0ca9d7fe9e2e69a2215"
+message = "chore: convert recipe to v1 & -rendered with conda-smithy 2026.11.6 and conda-forge-pinning 2026.11.30.01.20.5"
+date = "2026-11-30T10:48:06Z"
+author_name = "conda-forge-webservices[bot]"
+author_email = "91080706+conda-forge-webservices[bot]@users.noreply.github.com"
 
 [feedstock_states.matplotlib-label-lines-feedstock]
 recipe_type = "meta_yaml"
@@ -103348,9 +103622,22 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 2498
 
 [feedstock_states.nbprint-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 2035
+
+[feedstock_states.nbprint-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["conda-forge-webservices[bot]"]
+date = "2026-12-01T23:55:05Z"
+commit_sha = "b8b386eefae7ea8fb0ccbe65af22779016697167"
+
+[feedstock_states.nbprint-feedstock.recipe_commit_cache]
+sha = "b8b386eefae7ea8fb0ccbe65af22779016697167"
+message = "chore: convert recipe to v1 & -rendered with conda-smithy 2026.11.6 and conda-forge-pinning 2026.12.01.14.42.2"
+date = "2026-12-01T23:55:05Z"
+author_name = "conda-forge-webservices[bot]"
+author_email = "91080706+conda-forge-webservices[bot]@users.noreply.github.com"
 
 [feedstock_states.nbproject-feedstock]
 recipe_type = "meta_yaml"
@@ -105223,14 +105510,6 @@ contribution_type = "new_feedstock"
 contributors = ["nicolastharaud"]
 date = "2026-12-01T13:44:22Z"
 commit_sha = "77b8912d4d090b06329707b12401be107df02475"
-
-[feedstock_states.nicopal-feedstock.recipe_commit_cache]
-sha = "77b8912d4d090b06329707b12401be107df02475"
-message = "Initial feedstock commit with conda-smithy 2026.11.6."
-date = "2026-12-01T13:44:22Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.nidaqmx-python-feedstock]
 recipe_type = "recipe_v1"
@@ -110779,14 +111058,6 @@ contribution_type = "new_feedstock"
 contributors = ["eunos-1128"]
 date = "2026-12-01T14:21:59Z"
 commit_sha = "79106e4ff035a73c53ae10ca9ff31e4d3e01c507"
-
-[feedstock_states.openhands-sdk-feedstock.recipe_commit_cache]
-sha = "79106e4ff035a73c53ae10ca9ff31e4d3e01c507"
-message = "Initial feedstock commit with conda-smithy 2026.11.6."
-date = "2026-12-01T14:21:59Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.openhsi-feedstock]
 recipe_type = "meta_yaml"
@@ -119304,22 +119575,6 @@ contributors = ["jonas-eschle"]
 date = "2026-12-01T08:39:51Z"
 commit_sha = "d7e28f77cb7c99325771f67185c153cd0d47dbc1"
 
-[feedstock_states.phasespace-feedstock.recipe_commit_cache]
-sha = "d7e28f77cb7c99325771f67185c153cd0d47dbc1"
-message = """
-Convert to a v1 recipe, build with rattler-build + pixi
-
-- recipe/meta.yaml -> recipe/recipe.yaml (crm convert, then tidied):
-  literal package name, host python pinned to python_min.*, pip install
-  with --no-deps --no-build-isolation
-- test imports and pip check at both python_min and the latest Python
-- conda-forge.yml: conda_build_tool rattler-build, conda_install_tool
-  pixi; drop the conda-build-only pkg_format setting"""
-date = "2026-12-01T08:39:51Z"
-author_login = "chrisburr"
-author_name = "Chris Burr"
-author_email = "christopher.burr@cern.ch"
-
 [feedstock_states.phasexmlcreator-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -123001,7 +123256,7 @@ commit_sha = "6112c2e72d649338afc8056599ee3d47e4ade6e3"
 [feedstock_states.pot-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
-downloads = 130057
+downloads = 126708
 
 [feedstock_states.potentials-feedstock]
 recipe_type = "recipe_v1"
@@ -126246,13 +126501,6 @@ contributors = ["HeavyTony2"]
 date = "2026-11-30T20:46:47Z"
 commit_sha = "e1e6651ae04a71e3fd4c9d1de3d9ed973755bad0"
 
-[feedstock_states.pyacoustid-feedstock.recipe_commit_cache]
-sha = "e1e6651ae04a71e3fd4c9d1de3d9ed973755bad0"
-message = "chore: convert recipe to v1 & -rendered with conda-smithy 2026.11.6 and conda-forge-pinning 2026.11.30.12.03.0"
-date = "2026-11-30T20:46:47Z"
-author_name = "conda-forge-webservices[bot]"
-author_email = "91080706+conda-forge-webservices[bot]@users.noreply.github.com"
-
 [feedstock_states.pyactivestorage-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2026-11-18T09:54:56.509513098+00:00"
@@ -126617,6 +126865,24 @@ contribution_type = "new_feedstock"
 contributors = ["wouterbles"]
 date = "2026-04-27T14:07:04Z"
 commit_sha = "4d71affda2774085bc097af1f6fd39dfd86a800e"
+
+[feedstock_states.pyausaxs-feedstock]
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
+
+[feedstock_states.pyausaxs-feedstock.attribution]
+contribution_type = "new_feedstock"
+contributors = ["backmari"]
+date = "2026-12-02T18:58:40Z"
+commit_sha = "5ebca5d4944366f2f233ca30bb89aa1212a8adf6"
+
+[feedstock_states.pyausaxs-feedstock.recipe_commit_cache]
+sha = "5ebca5d4944366f2f233ca30bb89aa1212a8adf6"
+message = "Initial feedstock commit with conda-smithy 2026.11.6."
+date = "2026-12-02T18:58:40Z"
+author_login = "conda-forge-admin"
+author_name = "conda-forge-admin"
+author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.pyauthenticator-feedstock]
 recipe_type = "recipe_v1"
@@ -129370,7 +129636,7 @@ downloads = 136
 [feedstock_states.pyferret-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
-downloads = 134593
+downloads = 129693
 
 [feedstock_states.pyfes-feedstock]
 recipe_type = "recipe_v1"
@@ -131046,6 +131312,24 @@ contributors = ["pavelzw"]
 date = "2026-11-06T22:24:03Z"
 commit_sha = "3b840089ad2f6b230a323b5ce57e457641b83767"
 
+[feedstock_states.pyiraspa-feedstock]
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
+
+[feedstock_states.pyiraspa-feedstock.attribution]
+contribution_type = "new_feedstock"
+contributors = ["dubbelda"]
+date = "2026-12-01T19:29:19Z"
+commit_sha = "a66ee8edc478778666a9426e37c4985823e1a0f2"
+
+[feedstock_states.pyiraspa-feedstock.recipe_commit_cache]
+sha = "a66ee8edc478778666a9426e37c4985823e1a0f2"
+message = "Initial feedstock commit with conda-smithy 2026.11.6."
+date = "2026-12-01T19:29:19Z"
+author_login = "conda-forge-admin"
+author_name = "conda-forge-admin"
+author_email = "chrisburr73+conda-forge-admin@gmail.com"
+
 [feedstock_states.pyirf-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -131930,14 +132214,6 @@ contributors = ["john-mulvey"]
 date = "2026-11-30T16:19:24Z"
 commit_sha = "7d7e4e9d5d2766420e07cb9b652f0cc043d5ca12"
 
-[feedstock_states.pylimma-feedstock.recipe_commit_cache]
-sha = "7d7e4e9d5d2766420e07cb9b652f0cc043d5ca12"
-message = "Initial feedstock commit with conda-smithy 2026.11.6."
-date = "2026-11-30T16:19:24Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
-
 [feedstock_states.pylinalg-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -132558,7 +132834,7 @@ downloads = 11308
 [feedstock_states.pymeasure-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
-downloads = 16869
+downloads = 9347
 
 [feedstock_states.pymeasure-feedstock.attribution]
 contribution_type = "conversion"
@@ -137805,29 +138081,6 @@ contribution_type = "conversion"
 contributors = ["chrisburr"]
 date = "2026-12-01T08:37:27Z"
 commit_sha = "f0aaabae504846d204152271a6a849b4ec7f0890"
-
-[feedstock_states.pytest-click-feedstock.recipe_commit_cache]
-sha = "f0aaabae504846d204152271a6a849b4ec7f0890"
-message = """
-Convert to a v1 recipe built with rattler-build + pixi; fix 2.0.0 deps
-
-pytest-click 2.0.0 switched its build backend from setuptools to
-hatchling, which is why the bot PR failed with "Cannot import
-'hatchling.build'". Upstream also raised its floor to pytest >=7.0 and
-requires-python >=3.11 (matching the current global python_min).
-
-- host: setuptools/wheel -> hatchling; run: pytest >=5.0 -> >=7.0
-- convert meta.yaml to recipe.yaml, build with rattler-build, install
-  with pixi; drop the conda-build-only error_overlinking setting
-- run the upstream test suite shipped in the sdist, and add a strict
-  package_contents check alongside import + pip check on python_min and
-  the latest python
-
-Verified with a local linux-64 rattler-build build: all tests pass."""
-date = "2026-12-01T08:37:27Z"
-author_login = "chrisburr"
-author_name = "Chris Burr"
-author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.pytest-cloud-feedstock]
 recipe_type = "meta_yaml"
@@ -145852,14 +146105,6 @@ contributors = [
 ]
 date = "2026-12-01T11:42:02Z"
 commit_sha = "62118836587d0608ce8f087c85dee5ebb39b222c"
-
-[feedstock_states.r-bat-feedstock.recipe_commit_cache]
-sha = "62118836587d0608ce8f087c85dee5ebb39b222c"
-message = "Initial feedstock commit with conda-smithy 2026.11.6."
-date = "2026-12-01T11:42:02Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.r-batch-feedstock]
 recipe_type = "meta_yaml"
@@ -170509,14 +170754,6 @@ contributors = [
 date = "2026-11-30T16:03:44Z"
 commit_sha = "5b3a8c8b134007336292bc76447fa723719295b7"
 
-[feedstock_states.rocroller-feedstock.recipe_commit_cache]
-sha = "5b3a8c8b134007336292bc76447fa723719295b7"
-message = "Initial feedstock commit with conda-smithy 2026.11.6."
-date = "2026-11-30T16:03:44Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
-
 [feedstock_states.roct-thunk-interface-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -170534,14 +170771,6 @@ contributors = [
 ]
 date = "2026-12-01T11:32:10Z"
 commit_sha = "33429417ecbbe9d18074a905f4f29534ade0bf8f"
-
-[feedstock_states.rocwmma-feedstock.recipe_commit_cache]
-sha = "33429417ecbbe9d18074a905f4f29534ade0bf8f"
-message = "Initial feedstock commit with conda-smithy 2026.11.6."
-date = "2026-12-01T11:32:10Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.rod-feedstock]
 recipe_type = "recipe_v1"
@@ -174830,14 +175059,6 @@ contribution_type = "new_feedstock"
 contributors = ["rodrigo-arenas"]
 date = "2026-11-30T14:28:33Z"
 commit_sha = "245b9b0c261598f90d5d2262003e933a6f97b356"
-
-[feedstock_states.scikit-link-feedstock.recipe_commit_cache]
-sha = "245b9b0c261598f90d5d2262003e933a6f97b356"
-message = "Initial feedstock commit with conda-smithy 2026.11.6."
-date = "2026-11-30T14:28:33Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.scikit-maad-feedstock]
 recipe_type = "recipe_v1"
@@ -184377,13 +184598,6 @@ contributors = ["conda-forge-webservices[bot]"]
 date = "2026-11-30T10:48:14Z"
 commit_sha = "3ec21dd15fb34b619d74938ad33213d58e9abae8"
 
-[feedstock_states.spqr-feedstock.recipe_commit_cache]
-sha = "3ec21dd15fb34b619d74938ad33213d58e9abae8"
-message = "chore: convert recipe to v1 & -rendered with conda-smithy 2026.11.6 and conda-forge-pinning 2026.11.30.01.20.5"
-date = "2026-11-30T10:48:14Z"
-author_name = "conda-forge-webservices[bot]"
-author_email = "91080706+conda-forge-webservices[bot]@users.noreply.github.com"
-
 [feedstock_states.spr-rust-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -185618,14 +185832,6 @@ contribution_type = "new_feedstock"
 contributors = ["isuruf"]
 date = "2026-12-01T12:48:57Z"
 commit_sha = "65aa29635a495719e4b1575ba44acebb0b011226"
-
-[feedstock_states.stablehlo-feedstock.recipe_commit_cache]
-sha = "65aa29635a495719e4b1575ba44acebb0b011226"
-message = "Initial feedstock commit with conda-smithy 2026.11.6."
-date = "2026-12-01T12:48:57Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.stac-check-feedstock]
 recipe_type = "meta_yaml"
@@ -201155,17 +201361,6 @@ contributors = ["carlodri"]
 date = "2026-11-30T10:30:24Z"
 commit_sha = "a4991d59fba772d21c4442b6e37b153e05b1065e"
 
-[feedstock_states.uvloop-feedstock.recipe_commit_cache]
-sha = "a4991d59fba772d21c4442b6e37b153e05b1065e"
-message = """
-feat: convert recipe to v1 format (rattler-build)
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"""
-date = "2026-11-30T10:30:24Z"
-author_login = "carlodri"
-author_name = "Carlo"
-author_email = "carlodri@users.noreply.github.com"
-
 [feedstock_states.uvu-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -203224,9 +203419,22 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 50140
 
 [feedstock_states.voxel51-eta-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-02T23:40:57.878463971+00:00"
 downloads = 3558
+
+[feedstock_states.voxel51-eta-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["p-vdp"]
+date = "2026-12-01T20:09:09Z"
+commit_sha = "b8611b7f8adc4e1e08efd7f876288850e0c15cec"
+
+[feedstock_states.voxel51-eta-feedstock.recipe_commit_cache]
+sha = "b8611b7f8adc4e1e08efd7f876288850e0c15cec"
+message = "chore: convert recipe to v1 & -rendered with conda-smithy 2026.11.6 and conda-forge-pinning 2026.12.01.14.42.2"
+date = "2026-12-01T20:09:09Z"
+author_name = "conda-forge-webservices[bot]"
+author_email = "91080706+conda-forge-webservices[bot]@users.noreply.github.com"
 
 [feedstock_states.voyageai-feedstock]
 recipe_type = "recipe_v1"
