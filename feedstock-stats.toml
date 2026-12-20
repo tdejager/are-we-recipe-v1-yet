@@ -1,8 +1,8 @@
-total_feedstocks = 31010
-recipe_v1_count = 9983
-meta_yaml_count = 21027
+total_feedstocks = 31014
+recipe_v1_count = 9986
+meta_yaml_count = 21028
 unknown_count = 0
-last_updated = "2026-12-19T07:18:46.832227258+00:00"
+last_updated = "2026-12-20T07:29:07.397022199+00:00"
 
 [feedstock_states."$c_stdlib_stub-feedstock"]
 recipe_type = "meta_yaml"
@@ -7876,14 +7876,6 @@ contributors = ["henryiii"]
 date = "2026-12-18T23:14:25Z"
 commit_sha = "8944c3d5aedb1adec0697526fba2293e9181307f"
 
-[feedstock_states.armadillo-feedstock.recipe_commit_cache]
-sha = "8944c3d5aedb1adec0697526fba2293e9181307f"
-message = "Convert to v1 feedstock and use pixi as conda install tool"
-date = "2026-12-18T23:14:25Z"
-author_login = "henryiii"
-author_name = "Henry Schreiner"
-author_email = "henryschreineriii@gmail.com"
-
 [feedstock_states.arn-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -10572,14 +10564,6 @@ contribution_type = "conversion"
 contributors = ["dbast"]
 date = "2026-12-18T15:08:04Z"
 commit_sha = "c9d058749afe9437378f7a1f7ea20d0df903836d"
-
-[feedstock_states.autovizwidget-feedstock.recipe_commit_cache]
-sha = "c9d058749afe9437378f7a1f7ea20d0df903836d"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T15:08:04Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
 
 [feedstock_states.autowrap-feedstock]
 recipe_type = "recipe_v1"
@@ -16278,6 +16262,27 @@ contributors = ["thewchan"]
 date = "2025-04-16T15:52:14Z"
 commit_sha = "fc4da0d4a8dcd39753d0dc6a216ef2a5ec83279c"
 
+[feedstock_states.bmad-eval-quality-feedstock]
+recipe_type = "recipe_v1"
+last_changed = "2026-12-20T07:29:01.577170977+00:00"
+
+[feedstock_states.bmad-eval-quality-feedstock.attribution]
+contribution_type = "new_feedstock"
+contributors = [
+    "rxm7706",
+    "pb01ka",
+]
+date = "2026-12-19T12:33:05Z"
+commit_sha = "547de25c4eedfa256650741b1fbf2050dbad303f"
+
+[feedstock_states.bmad-eval-quality-feedstock.recipe_commit_cache]
+sha = "547de25c4eedfa256650741b1fbf2050dbad303f"
+message = "Initial feedstock commit with conda-smithy 2026.12.2."
+date = "2026-12-19T12:33:05Z"
+author_login = "conda-forge-admin"
+author_name = "conda-forge-admin"
+author_email = "chrisburr73+conda-forge-admin@gmail.com"
+
 [feedstock_states.bmad-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2026-08-08T03:25:47.359622208+00:00"
@@ -19760,14 +19765,6 @@ contribution_type = "conversion"
 contributors = ["dbast"]
 date = "2026-12-18T15:55:11Z"
 commit_sha = "8895ab30e52b19040ce10d688fb2e511fbe62d9d"
-
-[feedstock_states.cashews-feedstock.recipe_commit_cache]
-sha = "8895ab30e52b19040ce10d688fb2e511fbe62d9d"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T15:55:11Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
 
 [feedstock_states.cashocs-feedstock]
 recipe_type = "recipe_v1"
@@ -49966,6 +49963,10 @@ recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 53675
 
+[feedstock_states.fastjsonschema-feedstock]
+recipe_type = "meta_yaml"
+last_changed = "2026-12-20T07:29:01.577170977+00:00"
+
 [feedstock_states.fastkmeans-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2026-04-23T03:08:15.336900412+00:00"
@@ -54599,14 +54600,6 @@ contributors = ["dbast"]
 date = "2026-12-18T08:10:46Z"
 commit_sha = "a19b46b92d539622b0b83985d47d8dca74fcb75b"
 
-[feedstock_states.font-ttf-dejavu-sans-mono-feedstock.recipe_commit_cache]
-sha = "a19b46b92d539622b0b83985d47d8dca74fcb75b"
-message = "Migrate to v1 recipe format- #7"
-date = "2026-12-18T08:10:46Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
-
 [feedstock_states.font-ttf-geist-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2026-10-28T07:52:28.793909583+00:00"
@@ -54639,14 +54632,6 @@ contribution_type = "conversion"
 contributors = ["dbast"]
 date = "2026-12-18T08:27:59Z"
 commit_sha = "dafbde6e1789bb765c6d7d5b18c20fbdbf7976ac"
-
-[feedstock_states.font-ttf-inconsolata-feedstock.recipe_commit_cache]
-sha = "dafbde6e1789bb765c6d7d5b18c20fbdbf7976ac"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T08:27:59Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
 
 [feedstock_states.font-ttf-noto-cjk-feedstock]
 recipe_type = "meta_yaml"
@@ -54709,14 +54694,6 @@ contribution_type = "conversion"
 contributors = ["dbast"]
 date = "2026-12-18T08:45:36Z"
 commit_sha = "c3bffd87b38102bd86400d84f85b7080b3411093"
-
-[feedstock_states.font-ttf-source-code-pro-feedstock.recipe_commit_cache]
-sha = "c3bffd87b38102bd86400d84f85b7080b3411093"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T08:45:36Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
 
 [feedstock_states.font-ttf-source-sans-3-feedstock]
 recipe_type = "recipe_v1"
@@ -64782,14 +64759,6 @@ contributors = ["soapy1"]
 date = "2026-12-14T16:41:05Z"
 commit_sha = "10ae758c22b4236014ff0d587d5bbc56757201c5"
 
-[feedstock_states.grpc-cpp-feedstock.recipe_commit_cache]
-sha = "10ae758c22b4236014ff0d587d5bbc56757201c5"
-message = "Rename meta.yaml -> recipe.yaml"
-date = "2026-12-14T16:41:05Z"
-author_login = "soapy1"
-author_name = "sophia"
-author_email = "scastellarin@quansight.com"
-
 [feedstock_states.grpc-google-iam-v1-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2026-01-17T02:50:09.826475179+00:00"
@@ -64910,14 +64879,6 @@ contribution_type = "conversion"
 contributors = ["ocefpaf"]
 date = "2026-12-18T11:15:21Z"
 commit_sha = "591cfebf180ab280c26f60f8639537b391011696"
-
-[feedstock_states.grplot-feedstock.recipe_commit_cache]
-sha = "591cfebf180ab280c26f60f8639537b391011696"
-message = "v1"
-date = "2026-12-18T11:15:21Z"
-author_login = "ocefpaf"
-author_name = "Filipe Fernandes"
-author_email = "ocefpaf@gmail.com"
 
 [feedstock_states.grunnur-feedstock]
 recipe_type = "recipe_v1"
@@ -67170,14 +67131,6 @@ contributors = ["pavelzw"]
 date = "2026-12-18T10:52:38Z"
 commit_sha = "cdb7d98afb13dc6e0d9a32dee48bd08a7b2fb66f"
 
-[feedstock_states.hazelcast-python-client-feedstock.recipe_commit_cache]
-sha = "cdb7d98afb13dc6e0d9a32dee48bd08a7b2fb66f"
-message = "Initial feedstock commit with conda-smithy 2026.12.2."
-date = "2026-12-18T10:52:38Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
-
 [feedstock_states.hazm-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -67376,14 +67329,6 @@ contribution_type = "conversion"
 contributors = ["dbast"]
 date = "2026-12-18T15:07:02Z"
 commit_sha = "67f6110fc47f818ed7bc0b37a16569af40796afa"
-
-[feedstock_states.hdijupyterutils-feedstock.recipe_commit_cache]
-sha = "67f6110fc47f818ed7bc0b37a16569af40796afa"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T15:07:02Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
 
 [feedstock_states.hdk-feedstock]
 recipe_type = "meta_yaml"
@@ -67749,6 +67694,10 @@ contributors = ["chrisburr"]
 date = "2026-03-20T01:13:33Z"
 commit_sha = "5c007a96fb88d5bccba8c7ae0ba80d8fa69652d1"
 
+[feedstock_states.hep_olll-feedstock]
+recipe_type = "meta_yaml"
+last_changed = "2026-12-20T07:29:01.577170977+00:00"
+
 [feedstock_states.hepconvert-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -67865,14 +67814,6 @@ contribution_type = "new_feedstock"
 contributors = ["xhochy"]
 date = "2026-12-18T10:52:45Z"
 commit_sha = "6f3fd1355ba6c253258f1048d3a94e93eb4f6489"
-
-[feedstock_states.hercules-hyperion-feedstock.recipe_commit_cache]
-sha = "6f3fd1355ba6c253258f1048d3a94e93eb4f6489"
-message = "Initial feedstock commit with conda-smithy 2026.12.2."
-date = "2026-12-18T10:52:45Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.herdr-app-feedstock]
 recipe_type = "recipe_v1"
@@ -69840,14 +69781,6 @@ contribution_type = "conversion"
 contributors = ["dbast"]
 date = "2026-12-18T16:41:30Z"
 commit_sha = "161bbf81eb5d0d381e55c784fd07d2a41b7d9add"
-
-[feedstock_states.hugo-feedstock.recipe_commit_cache]
-sha = "161bbf81eb5d0d381e55c784fd07d2a41b7d9add"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T16:41:30Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
 
 [feedstock_states.huira-feedstock]
 recipe_type = "meta_yaml"
@@ -72462,14 +72395,6 @@ contribution_type = "conversion"
 contributors = ["dbast"]
 date = "2026-12-18T14:50:19Z"
 commit_sha = "39673193fcc1a2c6a76b51e7c5f043231082260d"
-
-[feedstock_states.inflect-feedstock.recipe_commit_cache]
-sha = "39673193fcc1a2c6a76b51e7c5f043231082260d"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T14:50:19Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
 
 [feedstock_states.inflection-feedstock]
 recipe_type = "meta_yaml"
@@ -79243,14 +79168,6 @@ contributors = ["dbast"]
 date = "2026-12-18T15:46:14Z"
 commit_sha = "56f049fa3e01b3be556776cd71e44514e5631109"
 
-[feedstock_states.jupyterlab_code_formatter-feedstock.recipe_commit_cache]
-sha = "56f049fa3e01b3be556776cd71e44514e5631109"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T15:46:14Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
-
 [feedstock_states.jupyterlab_commands-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2026-09-02T06:48:36.040788193+00:00"
@@ -83886,14 +83803,6 @@ contributors = ["dbast"]
 date = "2026-12-18T14:52:05Z"
 commit_sha = "ea504e6fd3875f10fb39cbbf96e2ea3636cf0394"
 
-[feedstock_states.lazygit-feedstock.recipe_commit_cache]
-sha = "ea504e6fd3875f10fb39cbbf96e2ea3636cf0394"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T14:52:05Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
-
 [feedstock_states.lazyimread-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -86953,17 +86862,6 @@ contributors = ["carlodri"]
 date = "2026-12-18T10:16:42Z"
 commit_sha = "8d42d3766bf5d03f89248f72b7411e3ed74465e0"
 
-[feedstock_states.libjpeg-turbo-feedstock.recipe_commit_cache]
-sha = "8d42d3766bf5d03f89248f72b7411e3ed74465e0"
-message = """
-refactor: convert recipe to rattler-build v1 format
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"""
-date = "2026-12-18T10:16:42Z"
-author_login = "carlodri"
-author_name = "Carlo"
-author_email = "carlo.dri@gmail.com"
-
 [feedstock_states.libjsonnet-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2026-06-12T03:12:19.428096408+00:00"
@@ -89970,13 +89868,6 @@ contribution_type = "conversion"
 contributors = ["conda-forge-webservices[bot]"]
 date = "2026-12-18T15:37:02Z"
 commit_sha = "26e5d382a5e1c347eeb9752fdd7cf8a80d4f3919"
-
-[feedstock_states.linear_operator-feedstock.recipe_commit_cache]
-sha = "26e5d382a5e1c347eeb9752fdd7cf8a80d4f3919"
-message = "chore: convert recipe to v1 & -rendered with conda-smithy 2026.12.2 and conda-forge-pinning 2026.12.18.09.34.3"
-date = "2026-12-18T15:37:02Z"
-author_name = "conda-forge-webservices[bot]"
-author_email = "91080706+conda-forge-webservices[bot]@users.noreply.github.com"
 
 [feedstock_states.linearmodels-feedstock]
 recipe_type = "meta_yaml"
@@ -95814,14 +95705,6 @@ contribution_type = "conversion"
 contributors = ["dbast"]
 date = "2026-12-18T10:30:21Z"
 commit_sha = "e0d175dc26750afbb5e12b837e5c27f26cbbba17"
-
-[feedstock_states.mcp-feedstock.recipe_commit_cache]
-sha = "e0d175dc26750afbb5e12b837e5c27f26cbbba17"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T10:30:21Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
 
 [feedstock_states.mcp-grafana-feedstock]
 recipe_type = "recipe_v1"
@@ -125251,6 +125134,24 @@ contributors = ["apcamargo"]
 date = "2026-05-23T17:03:41Z"
 commit_sha = "825a5d8dd50b632048e136b41cc4b049a8c558af"
 
+[feedstock_states.polars-readstat-feedstock]
+recipe_type = "recipe_v1"
+last_changed = "2026-12-20T07:29:01.577170977+00:00"
+
+[feedstock_states.polars-readstat-feedstock.attribution]
+contribution_type = "new_feedstock"
+contributors = ["jrothbaum"]
+date = "2026-12-19T18:53:04Z"
+commit_sha = "b3961de5e291bdc8fa496a0e4e17fead778e5fe7"
+
+[feedstock_states.polars-readstat-feedstock.recipe_commit_cache]
+sha = "b3961de5e291bdc8fa496a0e4e17fead778e5fe7"
+message = "Initial feedstock commit with conda-smithy 2026.12.19."
+date = "2026-12-19T18:53:04Z"
+author_login = "conda-forge-admin"
+author_name = "conda-forge-admin"
+author_email = "chrisburr73+conda-forge-admin@gmail.com"
+
 [feedstock_states.polars-st-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2025-11-02T02:34:19.010886963+00:00"
@@ -131293,14 +131194,6 @@ contributors = ["dbast"]
 date = "2026-12-18T14:24:54Z"
 commit_sha = "93f5b2e9786ec5f78ec153389dfdc204e1c30d56"
 
-[feedstock_states.pydash-feedstock.recipe_commit_cache]
-sha = "93f5b2e9786ec5f78ec153389dfdc204e1c30d56"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T14:24:54Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
-
 [feedstock_states.pydata-google-auth-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -132382,7 +132275,7 @@ downloads = 136
 [feedstock_states.pyferret-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
-downloads = 134593
+downloads = 129693
 
 [feedstock_states.pyfes-feedstock]
 recipe_type = "recipe_v1"
@@ -135636,7 +135529,7 @@ downloads = 11308
 [feedstock_states.pymeasure-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
-downloads = 9347
+downloads = 16869
 
 [feedstock_states.pymeasure-feedstock.attribution]
 contribution_type = "conversion"
@@ -139837,14 +139730,6 @@ contributors = ["dbast"]
 date = "2026-12-18T13:37:44Z"
 commit_sha = "79b84f154d4c5c2b9bfd558a3f6078002debe4b4"
 
-[feedstock_states.pyspark-feedstock.recipe_commit_cache]
-sha = "79b84f154d4c5c2b9bfd558a3f6078002debe4b4"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T13:37:44Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
-
 [feedstock_states.pyspark-flame-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -141318,14 +141203,6 @@ contributors = ["dbast"]
 date = "2026-12-18T14:03:26Z"
 commit_sha = "db2df0ab060c5e987ada5f8c804501adbb9c28ff"
 
-[feedstock_states.pytest-html-feedstock.recipe_commit_cache]
-sha = "db2df0ab060c5e987ada5f8c804501adbb9c28ff"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T14:03:26Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
-
 [feedstock_states.pytest-httpserver-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2026-11-12T09:07:29.585904825+00:00"
@@ -141940,19 +141817,6 @@ contribution_type = "conversion"
 contributors = ["henryiii"]
 date = "2026-12-18T23:14:55Z"
 commit_sha = "4f7d88bfb89983a71c32181096053014e3afd686"
-
-[feedstock_states.pytest-subprocess-feedstock.recipe_commit_cache]
-sha = "4f7d88bfb89983a71c32181096053014e3afd686"
-message = """
-feat: convert recipe to v1 format and use pixi
-
-Port 1.6.0 from meta.yaml, and use rattler-build with pixi.
-
-Assisted-by: ClaudeCode:claude-opus-5-5"""
-date = "2026-12-18T23:14:55Z"
-author_login = "henryiii"
-author_name = "Henry Schreiner"
-author_email = "henryfs@princeton.edu"
 
 [feedstock_states.pytest-subtests-feedstock]
 recipe_type = "meta_yaml"
@@ -143995,14 +143859,6 @@ contribution_type = "conversion"
 contributors = ["dbast"]
 date = "2026-12-18T14:39:24Z"
 commit_sha = "720abd0d561080a0e3c0169da0bb82578260ed55"
-
-[feedstock_states.python-rapidjson-feedstock.recipe_commit_cache]
-sha = "720abd0d561080a0e3c0169da0bb82578260ed55"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T14:39:24Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
 
 [feedstock_states.python-redis-lock-feedstock]
 recipe_type = "recipe_v1"
@@ -175067,14 +174923,6 @@ contributors = ["dbast"]
 date = "2026-12-18T09:16:30Z"
 commit_sha = "68d11401fbf306c5d76427fd2b3b7a0877695865"
 
-[feedstock_states.rsa-feedstock.recipe_commit_cache]
-sha = "68d11401fbf306c5d76427fd2b3b7a0877695865"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T09:16:30Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
-
 [feedstock_states.rsatoolbox-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -182222,14 +182070,6 @@ contributors = ["dbast"]
 date = "2026-12-18T14:16:53Z"
 commit_sha = "c0c6ddb19f32e8803afcd1813e0874f815e4f3ac"
 
-[feedstock_states.simpleeval-feedstock.recipe_commit_cache]
-sha = "c0c6ddb19f32e8803afcd1813e0874f815e4f3ac"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T14:16:53Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
-
 [feedstock_states.simplegeneric-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -183459,14 +183299,6 @@ contributors = ["arjxn-py"]
 date = "2026-12-18T11:15:09Z"
 commit_sha = "410eb58190a758de140825ee29557e87f2d1fee8"
 
-[feedstock_states.slicot-feedstock.recipe_commit_cache]
-sha = "410eb58190a758de140825ee29557e87f2d1fee8"
-message = "Initial feedstock commit with conda-smithy 2026.12.2."
-date = "2026-12-18T11:15:09Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
-
 [feedstock_states.sliderule-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -184331,13 +184163,6 @@ contribution_type = "conversion"
 contributors = ["conda-forge-webservices[bot]"]
 date = "2026-12-18T21:27:52Z"
 commit_sha = "3cf1f4a7ba51a715223416c1e61a8ae8eddac7c9"
-
-[feedstock_states.snowplow-tracker-feedstock.recipe_commit_cache]
-sha = "3cf1f4a7ba51a715223416c1e61a8ae8eddac7c9"
-message = "chore: convert recipe to v1 & -rendered with conda-smithy 2026.12.2 and conda-forge-pinning 2026.12.18.15.49.5"
-date = "2026-12-18T21:27:52Z"
-author_name = "conda-forge-webservices[bot]"
-author_email = "91080706+conda-forge-webservices[bot]@users.noreply.github.com"
 
 [feedstock_states.snuggs-feedstock]
 recipe_type = "meta_yaml"
@@ -185874,14 +185699,6 @@ contribution_type = "conversion"
 contributors = ["dbast"]
 date = "2026-12-18T15:27:32Z"
 commit_sha = "71e8b0af72684f8f13e526cddb31b64105d57d6d"
-
-[feedstock_states.sparkmagic-feedstock.recipe_commit_cache]
-sha = "71e8b0af72684f8f13e526cddb31b64105d57d6d"
-message = "Migrate to v1 recipe format"
-date = "2026-12-18T15:27:32Z"
-author_login = "dbast"
-author_name = "Daniel Bast"
-author_email = "2790401+dbast@users.noreply.github.com"
 
 [feedstock_states.sparktorch-feedstock]
 recipe_type = "meta_yaml"
@@ -194460,9 +194277,22 @@ date = "2026-05-08T20:39:29Z"
 commit_sha = "6e30181e7a1ff0bb45b5d803c80fdb96b9c8cbd9"
 
 [feedstock_states.term-image-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-20T07:29:01.577170977+00:00"
 downloads = 5347
+
+[feedstock_states.term-image-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["conda-forge-webservices[bot]"]
+date = "2026-12-19T21:34:43Z"
+commit_sha = "bd9c141592ec99a006cd89fbbc63f15c52f60b8e"
+
+[feedstock_states.term-image-feedstock.recipe_commit_cache]
+sha = "bd9c141592ec99a006cd89fbbc63f15c52f60b8e"
+message = "chore: convert recipe to v1 & -rendered with conda-smithy 2026.12.19 and conda-forge-pinning 2026.12.19.19.41.4"
+date = "2026-12-19T21:34:43Z"
+author_name = "conda-forge-webservices[bot]"
+author_email = "91080706+conda-forge-webservices[bot]@users.noreply.github.com"
 
 [feedstock_states.termcolor-cpp-feedstock]
 recipe_type = "meta_yaml"
@@ -205120,14 +204950,6 @@ contribution_type = "conversion"
 contributors = ["ocefpaf"]
 date = "2026-12-18T11:28:50Z"
 commit_sha = "3654a15b1e947254870ae9eb667c43e62cea4781"
-
-[feedstock_states.usgs-strec-feedstock.recipe_commit_cache]
-sha = "3654a15b1e947254870ae9eb667c43e62cea4781"
-message = "v1"
-date = "2026-12-18T11:28:50Z"
-author_login = "ocefpaf"
-author_name = "Filipe Fernandes"
-author_email = "ocefpaf@gmail.com"
 
 [feedstock_states.usgscsm-feedstock]
 recipe_type = "meta_yaml"
