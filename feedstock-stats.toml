@@ -1,8 +1,8 @@
-total_feedstocks = 31014
-recipe_v1_count = 9986
-meta_yaml_count = 21028
+total_feedstocks = 31015
+recipe_v1_count = 10021
+meta_yaml_count = 20994
 unknown_count = 0
-last_updated = "2026-12-20T07:29:07.397022199+00:00"
+last_updated = "2026-12-21T08:15:05.962684800+00:00"
 
 [feedstock_states."$c_stdlib_stub-feedstock"]
 recipe_type = "meta_yaml"
@@ -9512,9 +9512,28 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 1181554
 
 [feedstock_states.atkmm-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 5718
+
+[feedstock_states.atkmm-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["wolfv"]
+date = "2026-12-20T12:34:42Z"
+commit_sha = "2fd58c66dc56e0cc39f94ba4163585e88d450ddf"
+
+[feedstock_states.atkmm-feedstock.recipe_commit_cache]
+sha = "2fd58c66dc56e0cc39f94ba4163585e88d450ddf"
+message = """
+Update atkmm-1.6 to 2.28.5, add linux-aarch64, convert to v1
+
+linux-aarch64 is the one platform gtkmm-3.0 still lacks atkmm-1.6 on.
+Build osx-arm64 natively, convert the recipe to the v1 format, and add
+wolfv as a maintainer."""
+date = "2026-12-20T12:34:42Z"
+author_login = "wolfv"
+author_name = "Wolf Vollprecht"
+author_email = "w.vollprecht@gmail.com"
 
 [feedstock_states.atlantis-feedstock]
 recipe_type = "meta_yaml"
@@ -16275,14 +16294,6 @@ contributors = [
 date = "2026-12-19T12:33:05Z"
 commit_sha = "547de25c4eedfa256650741b1fbf2050dbad303f"
 
-[feedstock_states.bmad-eval-quality-feedstock.recipe_commit_cache]
-sha = "547de25c4eedfa256650741b1fbf2050dbad303f"
-message = "Initial feedstock commit with conda-smithy 2026.12.2."
-date = "2026-12-19T12:33:05Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
-
 [feedstock_states.bmad-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2026-08-08T03:25:47.359622208+00:00"
@@ -21644,9 +21655,29 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 19609
 
 [feedstock_states.cgsi-gsoap-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 265420
+
+[feedstock_states.cgsi-gsoap-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T19:22:56Z"
+commit_sha = "4e2c3f1ce624c6febf9bc9bcbefd5452c5fd877f"
+
+[feedstock_states.cgsi-gsoap-feedstock.recipe_commit_cache]
+sha = "4e2c3f1ce624c6febf9bc9bcbefd5452c5fd877f"
+message = """
+feat: convert to a v1 recipe, build with rattler-build + pixi
+
+Convert recipe/meta.yaml to the v1 recipe.yaml format with
+conda-recipe-manager and build with rattler-build, installing with pixi.
+The pkg_format conda_build option is dropped as rattler-build always
+writes .conda v2 packages."""
+date = "2026-12-20T19:22:56Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.cgsmiles-feedstock]
 recipe_type = "recipe_v1"
@@ -24720,9 +24751,26 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 24410
 
 [feedstock_states.cmreshandler-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 161013
+
+[feedstock_states.cmreshandler-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T19:36:02Z"
+commit_sha = "3419c9df90b2fa5f8fab1c54e20db9d1ec445358"
+
+[feedstock_states.cmreshandler-feedstock.recipe_commit_cache]
+sha = "3419c9df90b2fa5f8fab1c54e20db9d1ec445358"
+message = """
+feat: convert to a v1 recipe, build with rattler-build + pixi
+
+Converted with conda-recipe-manager, then the package name made literal, python_min pinned as python_min.*, pip check enabled on python_min and the latest Python, and setuptools added to host as the build backend. license_family is gone from v1. conda-build-only pkg_format dropped from conda-forge.yml."""
+date = "2026-12-20T19:36:02Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.cmrt-feedstock]
 recipe_type = "meta_yaml"
@@ -24799,9 +24847,55 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 413731
 
 [feedstock_states.cni-plugins-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 402002
+
+[feedstock_states.cni-plugins-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T10:08:12Z"
+commit_sha = "33bd67c5566927af1c4403d79519082b33a468a7"
+
+[feedstock_states.cni-plugins-feedstock.recipe_commit_cache]
+sha = "33bd67c5566927af1c4403d79519082b33a468a7"
+message = """
+feat: update to 1.10.0, convert to a v1 recipe, build with rattler-build + pixi
+
+Update cni-plugins from 1.3.0 to 1.10.0, superseding the stale autotick
+PRs for 1.4.0 to 1.5.1 and the ARM OSX migrator PR (the plugins are
+Linux-only, so osx-arm64 is not added).
+
+Convert recipe/meta.yaml to recipe/recipe.yaml (crm convert + manual
+cleanup) and switch conda-forge.yml to conda_build_tool: rattler-build and
+conda_install_tool: pixi, dropping the conda-build-only pkg_format key.
+
+Platforms: linux-aarch64 is now built natively on GitHub Actions
+(ubuntu-24.04-arm) instead of on Azure; linux-ppc64le is now
+cross-compiled from linux-64, which is trivial for a pure Go build.
+
+Recipe changes:
+- Drop the cni 1.0.1 host/run dependency. The conda cni package only
+  ships the cnitool binary; the plugins take the CNI library
+  (github.com/containernetworking/cni, v1.3.1 in go.mod) as a Go module
+  compiled into each static binary, and nothing execs cnitool.
+- go.mod now requires go >=1.26.8; the unpinned go-nocgo compiler
+  resolves to a recent enough version.
+- Drop the /etc/cni/net.d -> $PREFIX sed: no source file mentions that
+  path any more.
+- Build as upstream's release workflow does, stamping the version into
+  the binaries via buildversion.BuildVersion, plus -trimpath.
+- Collect third-party licenses with go-licenses save into license-files/
+  instead of the hand-rolled concatenation script, which only existed for
+  a conda-build limitation.
+- Tests: strict package_contents covering all 18 plugins built for Linux
+  (dummy, host-local, sbr, static, tap and vrf were not listed before), and
+  run every plugin to check it reports v1.10.0 plus a CNI_COMMAND=VERSION
+  query."""
+date = "2026-12-20T10:08:12Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.cnmaps-feedstock]
 recipe_type = "meta_yaml"
@@ -26608,9 +26702,23 @@ date = "2026-04-08T23:24:39Z"
 commit_sha = "838e57c95491f23c4bc941a974cbffbbcdc592d6"
 
 [feedstock_states.comtypes-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 24791
+
+[feedstock_states.comtypes-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["jsmolic"]
+date = "2026-12-21T03:32:12Z"
+commit_sha = "d2d824e7522d81129f5075338b86220a19dda713"
+
+[feedstock_states.comtypes-feedstock.recipe_commit_cache]
+sha = "d2d824e7522d81129f5075338b86220a19dda713"
+message = "Rename meta.yaml to recipe.yaml"
+date = "2026-12-21T03:32:12Z"
+author_login = "jsmolic"
+author_name = "Jakov Smolić"
+author_email = "jsmolic@quansight.com"
 
 [feedstock_states.con-duct-feedstock]
 recipe_type = "meta_yaml"
@@ -29705,9 +29813,30 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 1703
 
 [feedstock_states.cryptlib-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 687
+
+[feedstock_states.cryptlib-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T19:24:27Z"
+commit_sha = "0706b4b1863209152ff4240d0ae02073e5984092"
+
+[feedstock_states.cryptlib-feedstock.recipe_commit_cache]
+sha = "0706b4b1863209152ff4240d0ae02073e5984092"
+message = """
+feat: convert to a v1 recipe, build with rattler-build + pixi
+
+Convert recipe/meta.yaml to recipe/recipe.yaml with conda-recipe-manager
+and tidy the result (literal package name, list-form skip). Switch
+conda-forge.yml to conda_build_tool: rattler-build and
+conda_install_tool: pixi, and drop the conda-build-only
+conda_build.error_overlinking key."""
+date = "2026-12-20T19:24:27Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.cryptoauthlib-feedstock]
 recipe_type = "recipe_v1"
@@ -31812,9 +31941,23 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 136830
 
 [feedstock_states.cyrus-sasl-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 22985722
+
+[feedstock_states.cyrus-sasl-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["Hind-M"]
+date = "2026-12-20T11:56:46Z"
+commit_sha = "3020e6f2b11b25663a0d6c1b9a60c6b75b8da364"
+
+[feedstock_states.cyrus-sasl-feedstock.recipe_commit_cache]
+sha = "3020e6f2b11b25663a0d6c1b9a60c6b75b8da364"
+message = "rename recipe file"
+date = "2026-12-20T11:56:46Z"
+author_login = "h-vetinari"
+author_name = "H. Vetinari"
+author_email = "h.vetinari@gmx.com"
 
 [feedstock_states.cysgp4-feedstock]
 recipe_type = "meta_yaml"
@@ -32077,9 +32220,35 @@ date = "2026-11-06T22:23:51Z"
 commit_sha = "6d079cceb798e258cc3f2f2eb66b07c5aa961443"
 
 [feedstock_states.daemontools-encore-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 678
+
+[feedstock_states.daemontools-encore-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T19:48:05Z"
+commit_sha = "d771d167965debc158884ff8a0b96ffff5650cce"
+
+[feedstock_states.daemontools-encore-feedstock.recipe_commit_cache]
+sha = "d771d167965debc158884ff8a0b96ffff5650cce"
+message = """
+feat: convert to a v1 recipe, build with rattler-build + pixi
+
+Convert recipe/meta.yaml to recipe/recipe.yaml with conda-recipe-manager
+and tidy the result (literal package name, list-form skip). Switch
+conda-forge.yml to conda_build_tool: rattler-build and
+conda_install_tool: pixi, and drop the conda-build-only
+conda_build.error_overlinking key.
+
+ldflags.patch and cflags.patch are rewritten as a/ b/ git diffs:
+rattler-build misdetected the old "conf-cc-orig"/"conf-cc" headers as
+already applied and silently skipped them, leaving the build to call a
+bare gcc."""
+date = "2026-12-20T19:48:05Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.daetk-feedstock]
 recipe_type = "meta_yaml"
@@ -34576,9 +34745,52 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 4311
 
 [feedstock_states.dcap-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 243319
+
+[feedstock_states.dcap-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T10:40:20Z"
+commit_sha = "6a145d236218c40bb74a67f0e8d627c8f16a6c1b"
+
+[feedstock_states.dcap-feedstock.recipe_commit_cache]
+sha = "6a145d236218c40bb74a67f0e8d627c8f16a6c1b"
+message = """
+feat: convert to a v1 recipe and build arm64 natively
+
+Replace meta.yaml with a v1 recipe.yaml built by rattler-build and
+installed with pixi, and drop the conda-build-only pkg_format setting.
+linux-aarch64 (GitHub Actions ubuntu-24.04-arm) and osx-arm64 (Azure
+macOS arm64) now build natively instead of being cross-compiled;
+linux-64, osx-64 and the cross-compiled linux-ppc64le are kept.
+
+Recipe changes beyond the mechanical conversion:
+- add libxcrypt to host on linux: the telnet tunnel plugin calls crypt()
+  and was linking libcrypt only because it happened to be in the host
+  environment through gct's perl dependency
+- pkg-config -> pkgconf
+- keep run_exports at x.x
+- overlinking_behavior: error on macOS. On linux rattler-build 0.81.0
+  reports bin/dccp -> lib/libdcap.so.1 (the package's own SONAME
+  symlink) as overlinking, fixed by prefix-dev/rattler-build#2975 which
+  is not released yet; with rattler-build 0.76.1 the linux linkage check
+  passes cleanly.
+- replace `which dccp` with a strict package_contents test, a check of
+  the version dccp reports and, on linux, a local file copy with dccp
+  compared with cmp. That copy silently exits with 255 on macOS, also
+  with the existing 2.47.14 build 3 osx-arm64 package, so it is gated.
+
+Verified locally: conda-smithy lint, a native osx-arm64 build and a
+linux-aarch64 build in the linux-anvil-aarch64 container (with
+rattler-build 0.81.0, and 0.76.1 for the linkage check), with make check
+and all recipe tests passing on both. linux-64, linux-ppc64le and
+osx-64 are left to CI."""
+date = "2026-12-20T10:40:20Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.dcc-feedstock]
 recipe_type = "meta_yaml"
@@ -56401,9 +56613,23 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 321796
 
 [feedstock_states.ftgl-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 417491
+
+[feedstock_states.ftgl-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["henryiii"]
+date = "2026-12-18T23:45:57Z"
+commit_sha = "e521f4e10c61ec7c9ad168277c9129cd9f642eed"
+
+[feedstock_states.ftgl-feedstock.recipe_commit_cache]
+sha = "e521f4e10c61ec7c9ad168277c9129cd9f642eed"
+message = "Convert to v1 feedstock and use pixi as conda install tool"
+date = "2026-12-18T23:45:57Z"
+author_login = "henryiii"
+author_name = "Henry Schreiner"
+author_email = "henryfs@princeton.edu"
 
 [feedstock_states.ftpretty-feedstock]
 recipe_type = "meta_yaml"
@@ -57433,9 +57659,69 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 4008
 
 [feedstock_states.gct-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 309740
+
+[feedstock_states.gct-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T23:38:38Z"
+commit_sha = "d322f3477eb9cda76291108beca81c73242c159d"
+
+[feedstock_states.gct-feedstock.recipe_commit_cache]
+sha = "d322f3477eb9cda76291108beca81c73242c159d"
+message = """
+feat: convert to a v1 recipe and build arm64 natively
+
+Replace meta.yaml with a v1 recipe.yaml built by rattler-build and
+installed with pixi. Drop the conda-build-only pkg_format setting and
+move the deprecated azure.store_build_artifacts to
+workflow_settings.store_build_artifacts (still azure only).
+linux-aarch64 (GitHub Actions ubuntu-24.04-arm) and osx-arm64 (GitHub
+Actions macos-15) now build natively instead of being cross-compiled;
+linux-64, osx-64 and the cross-compiled linux-ppc64le are kept.
+
+This release no longer built with the current pinnings and compilers:
+- add a patch so gsi_openssh's configure accepts OpenSSL 3.3+ (pinned
+  3.5), matching the check upstream OpenSSH 9.8 uses
+- build as gnu17 and keep incompatible pointer types a warning: GCC 15
+  defaults to C23 and GCC 14+/clang 16+ make the pointer mismatches
+  errors; newer GCT releases fix the latter
+
+Recipe changes beyond the mechanical conversion:
+- add stdlib('c'); drop the __osx run constraint and
+  recipe/conda_build_config.yaml, since c_stdlib_version is 11.0 on
+  osx in the global pinning
+- link libltdl explicitly: it is a separate package now, so depend on
+  it in host (its run_exports replace pin_compatible("libtool")) and
+  move libtool to build
+- add libxcrypt to host on linux, as gsisshd links libcrypt
+- set OPENSSL to the host openssl: on macOS the build environment has
+  its own openssl, whose unrelocated path was embedded in grid-* scripts
+  such as grid-cert-request
+- pkg-config -> pkgconf
+- overlinking_behavior: error on macOS. On linux rattler-build 0.81.0
+  reports every link to the package's own libglobus_*.so.N SONAME
+  symlinks as overlinking (prefix-dev/rattler-build#2975, merged but not
+  released); with rattler-build 0.76.1 the linux linkage check passes
+  cleanly with error enabled.
+- tests: package_contents for the main libraries, headers and
+  executables, a check that the scripts use the environment's openssl,
+  globus-version must match the package version, a gsiscp local copy
+  compared with cmp, and gsissh-keygen writing keys into the test
+  directory instead of /tmp
+
+Verified locally: conda-smithy lint, a native osx-arm64 build (against
+the 12.1 SDK: the 27.0 Command Line Tools SDK no longer declares
+kSBXProfilePureComputation, CI uses the 11.0 SDK) and a linux-aarch64
+build in the linux-anvil-aarch64 container with rattler-build 0.81.0,
+all tests passing on both. linux-64, linux-ppc64le and osx-64 are left
+to CI."""
+date = "2026-12-20T23:38:38Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.gctree-feedstock]
 recipe_type = "meta_yaml"
@@ -59200,9 +59486,31 @@ date = "2026-01-22T08:48:27Z"
 commit_sha = "cc34fc441c95952079c4733a81a2e3227d64fa81"
 
 [feedstock_states.gfal2-util-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 43154
+
+[feedstock_states.gfal2-util-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T23:04:38Z"
+commit_sha = "6a58193fb36d26bc7c4b3030be6b44fe4ad73b3a"
+
+[feedstock_states.gfal2-util-feedstock.recipe_commit_cache]
+sha = "6a58193fb36d26bc7c4b3030be6b44fe4ad73b3a"
+message = """
+feat: convert to a v1 recipe, build with rattler-build + pixi
+
+1.9.1 was merged in #16 but its main build failed on a transient
+repodata error, so it was never uploaded. This also gets it built.
+
+Tests now run pip check on python_min and the latest Python, and the
+homepage moves to the DMC docs because dmc.web.cern.ch no longer
+resolves."""
+date = "2026-12-20T23:04:38Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.gfan-feedstock]
 recipe_type = "recipe_v1"
@@ -60451,9 +60759,23 @@ date = "2026-08-09T07:46:46Z"
 commit_sha = "015e3a3607a92ec0ef519fa63f11b223e046dcb3"
 
 [feedstock_states.gl2ps-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 5332637
+
+[feedstock_states.gl2ps-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["henryiii"]
+date = "2026-12-18T23:46:08Z"
+commit_sha = "97cdb3a1f8f52e46ed20d2c38b30ba7741a0cd02"
+
+[feedstock_states.gl2ps-feedstock.recipe_commit_cache]
+sha = "97cdb3a1f8f52e46ed20d2c38b30ba7741a0cd02"
+message = "Convert to v1 feedstock and use pixi as conda install tool"
+date = "2026-12-18T23:46:08Z"
+author_login = "henryiii"
+author_name = "Henry Schreiner"
+author_email = "henryfs@princeton.edu"
 
 [feedstock_states.glab-feedstock]
 recipe_type = "recipe_v1"
@@ -65012,9 +65334,57 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 3262
 
 [feedstock_states.gsoap-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 642816
+
+[feedstock_states.gsoap-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T23:20:47Z"
+commit_sha = "7e8dd7bd1b0b9009a539d4fd46477c5fa81e2c80"
+
+[feedstock_states.gsoap-feedstock.recipe_commit_cache]
+sha = "7e8dd7bd1b0b9009a539d4fd46477c5fa81e2c80"
+message = """
+feat: update to 2.8.148, convert to a v1 recipe and build arm64 natively
+
+Update gSOAP to 2.8.148 (sha256 checked against the MD5 that SourceForge
+publishes for the release).
+
+gsoap-libtool.patch no longer applied: configure.ac gained a wolfSSL
+branch. Rebase it so the wolfSSL and OpenSSL branches both link wsdl2h
+against libgsoapssl++.la like the others. The unused
+0001-Avoid-using-entire-std-namespace.patch is dropped; it was never
+listed in the recipe and no longer applies.
+
+Replace meta.yaml with a v1 recipe.yaml built by rattler-build and
+installed with pixi, and drop the conda-build-only pkg_format setting.
+Build osx-arm64 natively (GitHub Actions macos-15) instead of
+cross-compiling from osx-64, and linux-aarch64 natively on GitHub Actions
+(ubuntu-24.04-arm) instead of emulated on Azure; linux-64, linux-ppc64le
+and osx-64 are kept.
+
+Recipe changes beyond the mechanical conversion:
+- add compiler('c') (the C libraries were relying on the C++ compiler
+  package pulling in clang/gcc) and stdlib('c')
+- keep run_exports at x.x.x: the libtool patch sets the SONAME with
+  -release <full version>, so every release is a new ABI
+- enable overlinking_behavior: error
+- replace the per-file test -f checks with a strict package_contents
+  test, and add a functional test that runs soapcpp2 on a small service
+  definition, compiles the generated client against libgsoap++ via
+  pkg-config and runs it (the call fails to connect, which exercises
+  request serialisation and the socket layer without a server)
+
+Verified locally with rattler-build 0.81.0: conda-smithy lint, a native
+osx-arm64 build and a linux-aarch64 build with build-locally.py
+(linux-anvil-aarch64, GCC 15), all tests passing on both. linux-64,
+linux-ppc64le and osx-64 are left to CI."""
+date = "2026-12-20T23:20:47Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.gsolve-feedstock]
 recipe_type = "recipe_v1"
@@ -69459,9 +69829,52 @@ date = "2025-12-31T16:42:40Z"
 commit_sha = "bd611a534dfab590c07c615e5421e9cd0375b2df"
 
 [feedstock_states.htop-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 440655
+
+[feedstock_states.htop-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T10:01:44Z"
+commit_sha = "087419111e422ddd597029f491cbb1d26bc6647d"
+
+[feedstock_states.htop-feedstock.recipe_commit_cache]
+sha = "087419111e422ddd597029f491cbb1d26bc6647d"
+message = """
+feat: convert to a v1 recipe and build osx-arm64 and linux-aarch64 natively
+
+Convert recipe/meta.yaml to a v1 recipe/recipe.yaml (crm convert, then
+cleaned up by hand) and build it with rattler-build, installing with pixi.
+
+Recipe:
+- Inline the package name, drop the empty run_constraints and the
+  explicit ncurses run requirement (ncurses' run_exports already pins it).
+- Use pkgconf instead of the deprecated pkg-config.
+- Remove centos6-define-opath.patch and link-librt.patch: neither has been
+  applied since the source moved past them, and build.sh still adds -lrt.
+- Error on overlinking.
+- Tests: check the version string, run --help, draw one frame with
+  `htop -n 1` and look for the process table header, and a strict
+  package_contents check of the installed payload.
+- Bump the build number.
+
+conda-forge.yml:
+- conda_build_tool: rattler-build, conda_install_tool: pixi.
+- Build osx-arm64 natively on Azure instead of cross-compiling from osx-64.
+- Build linux-aarch64 natively on GitHub Actions arm runners instead of
+  the default (emulated/cross) provider.
+- Drop conda_build.pkg_format (rattler-build always writes .conda) and the
+  cos7 docker image override for linux-64 (the sysroot still targets
+  glibc 2.17).
+
+Verified locally: lint clean, native osx-arm64 build with make check and
+all tests passing, linux-aarch64 build in docker. linux-64, osx-64 and
+linux-ppc64le are left to CI."""
+date = "2026-12-20T10:01:44Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.htpolynet-feedstock]
 recipe_type = "meta_yaml"
@@ -73949,6 +74362,24 @@ recipe_type = "meta_yaml"
 last_changed = "2026-07-17T05:05:45.659269254+00:00"
 downloads = 115
 
+[feedstock_states.ipyradiacode-feedstock]
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
+
+[feedstock_states.ipyradiacode-feedstock.attribution]
+contribution_type = "new_feedstock"
+contributors = ["SylvainCorlay"]
+date = "2026-12-20T22:25:19Z"
+commit_sha = "a626fd08dffa061b6938b4225618e85fac5a0bbc"
+
+[feedstock_states.ipyradiacode-feedstock.recipe_commit_cache]
+sha = "a626fd08dffa061b6938b4225618e85fac5a0bbc"
+message = "Initial feedstock commit with conda-smithy 2026.12.19."
+date = "2026-12-20T22:25:19Z"
+author_login = "conda-forge-admin"
+author_name = "conda-forge-admin"
+author_email = "chrisburr73+conda-forge-admin@gmail.com"
+
 [feedstock_states.ipyradiant-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
@@ -77932,9 +78363,23 @@ last_changed = "2025-07-01T02:44:29.898410040+00:00"
 downloads = 1329
 
 [feedstock_states.jupyter-repo2docker-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 10041
+
+[feedstock_states.jupyter-repo2docker-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["ocefpaf"]
+date = "2026-12-20T12:28:32Z"
+commit_sha = "5a62a395fb23bd6d17b71f0c17d8cf6ecdc4a817"
+
+[feedstock_states.jupyter-repo2docker-feedstock.recipe_commit_cache]
+sha = "5a62a395fb23bd6d17b71f0c17d8cf6ecdc4a817"
+message = "v1"
+date = "2026-12-20T12:28:32Z"
+author_login = "ocefpaf"
+author_name = "Filipe Fernandes"
+author_email = "ocefpaf@gmail.com"
 
 [feedstock_states.jupyter-resource-usage-feedstock]
 recipe_type = "meta_yaml"
@@ -80861,9 +81306,55 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 11146
 
 [feedstock_states.keyutils-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 104770116
+
+[feedstock_states.keyutils-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T10:27:35Z"
+commit_sha = "becf1f40255d42d1348369f9509ac8158f632f34"
+
+[feedstock_states.keyutils-feedstock.recipe_commit_cache]
+sha = "becf1f40255d42d1348369f9509ac8158f632f34"
+message = """
+feat: convert to a v1 recipe and build linux-aarch64 natively on GitHub Actions
+
+Convert recipe/meta.yaml to a v1 recipe/recipe.yaml (crm convert, then
+cleaned up by hand) and build it with rattler-build, installing with pixi.
+
+Recipe:
+- Keep run_exports at pin_subpackage(keyutils, upper_bound='x'), matching
+  the previous max_pin='x' and the libkeyutils.so.1 SONAME.
+- Leave overlinking at the default warning for now: rattler-build >=0.77
+  flags links to libraries shipped in the same package (here keyctl ->
+  libkeyutils.so.1) as overlinking (prefix-dev/rattler-build#3005, seen
+  on the libmodulemd conversion); a TODO in the recipe
+  tracks turning it into an error.
+- Replace `test -f lib/libkeyutils.so` with a strict package_contents
+  check covering the whole payload (tools, request-key config, library,
+  header, pkg-config file and man pages). The file list was taken from
+  the published 1.6.3 build 1 package.
+- Drop the commented-out keyctl add/search tests; the keyring syscalls
+  are blocked by docker's seccomp profile so they cannot run on CI.
+- Bump the build number.
+
+conda-forge.yml:
+- conda_build_tool: rattler-build, conda_install_tool: pixi.
+- Make the native linux-aarch64 build explicit and run it on GitHub
+  Actions arm runners. linux-ppc64le and linux-riscv64 stay
+  cross-compiled from linux-64.
+- Drop conda_build.pkg_format (rattler-build always writes .conda).
+
+Verified locally: lint clean and render-only for every config. A local
+build was not possible because git.kernel.org returns an empty body for
+the snapshot tarball from this machine, so the build itself is left to
+CI."""
+date = "2026-12-20T10:27:35Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.kfac-jax-feedstock]
 recipe_type = "recipe_v1"
@@ -81701,9 +82192,23 @@ last_changed = "2026-06-22T03:12:38.655667527+00:00"
 downloads = 3743
 
 [feedstock_states.krb5-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 147840849
+
+[feedstock_states.krb5-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["h-vetinari"]
+date = "2026-12-19T23:35:20Z"
+commit_sha = "3a0c5c8bea143cb892447a67a98f8c41df6b281b"
+
+[feedstock_states.krb5-feedstock.recipe_commit_cache]
+sha = "3a0c5c8bea143cb892447a67a98f8c41df6b281b"
+message = "rename recipe file"
+date = "2026-12-19T23:35:20Z"
+author_login = "h-vetinari"
+author_name = "H. Vetinari"
+author_email = "h.vetinari@gmx.com"
 
 [feedstock_states.krbcontext-feedstock]
 recipe_type = "meta_yaml"
@@ -84067,9 +84572,26 @@ last_changed = "2026-01-28T03:00:00.033291417+00:00"
 downloads = 9096
 
 [feedstock_states.lbscriptslegacy-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 13595
+
+[feedstock_states.lbscriptslegacy-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T19:35:56Z"
+commit_sha = "8a25303f6fa370271023d8900c7e5d9fe2105f79"
+
+[feedstock_states.lbscriptslegacy-feedstock.recipe_commit_cache]
+sha = "8a25303f6fa370271023d8900c7e5d9fe2105f79"
+message = """
+feat: convert to a v1 recipe, build with rattler-build + pixi
+
+Converted with conda-recipe-manager, then the package name made literal, python_min pinned as python_min.*, the --help commands kept as a script test, and repository added. conda-build-only pkg_format dropped from conda-forge.yml."""
+date = "2026-12-20T19:35:56Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.lbsoftconfdb2clients-feedstock]
 recipe_type = "meta_yaml"
@@ -85980,9 +86502,53 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 302855456
 
 [feedstock_states.libfido2-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 1185080
+
+[feedstock_states.libfido2-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T10:07:29Z"
+commit_sha = "7dc1df5af55a6e809179eb16792e9db8c2853dc7"
+
+[feedstock_states.libfido2-feedstock.recipe_commit_cache]
+sha = "7dc1df5af55a6e809179eb16792e9db8c2853dc7"
+message = """
+feat: convert to a v1 recipe, build with rattler-build + pixi, native arm builds
+
+Convert recipe/meta.yaml to recipe/recipe.yaml (crm convert + manual
+cleanup) and switch conda-forge.yml to conda_build_tool: rattler-build and
+conda_install_tool: pixi, dropping the conda-build-only pkg_format key.
+
+Platforms: linux-aarch64 and osx-arm64 now build natively (identity
+build_platform mappings; linux-aarch64 on GitHub Actions ubuntu-24.04-arm,
+osx-arm64 on Azure macOS-15-arm64) instead of being cross-compiled from
+linux-64 / osx-64, so the tests now actually run there. linux-ppc64le stays
+cross-compiled.
+
+Recipe changes:
+- run_exports kept as pin_subpackage(libfido2, upper_bound='x'), matching
+  the libfido2.so.1 / libfido2.1.dylib SONAME.
+- Drop the unused C++ compiler (the project is C only) and replace the
+  deprecated pkg-config with pkgconf.
+- Stop shipping the static library and do not build examples/man pages.
+- Tests: strict package_contents covering the library, headers, the
+  fido2-{assert,cred,token} tools and the pkg-config file; run
+  fido2-token -L and check the pkg-config version.
+- Bump the build number for the changed package contents.
+
+overlinking_behavior: error is left out for now: rattler-build >=0.77
+reports the bundled tools as overlinking against the package's own
+libfido2.so.1 (prefix-dev/rattler-build#3005). Linkage is otherwise clean.
+
+Built and tested locally on osx-arm64 (rattler-build 0.76) and
+linux-aarch64 (build-locally.py, rattler-build 0.81); linux-64, osx-64 and
+linux-ppc64le are left to CI."""
+date = "2026-12-20T10:07:29Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.libfilepattern-feedstock]
 recipe_type = "meta_yaml"
@@ -88349,9 +88915,23 @@ last_changed = "2026-10-28T07:52:28.793909583+00:00"
 downloads = 156
 
 [feedstock_states.libspiro-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 1942
+
+[feedstock_states.libspiro-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["wolfv"]
+date = "2026-12-20T11:39:52Z"
+commit_sha = "399a42d5e16ce5532302af509a048ce743071a4a"
+
+[feedstock_states.libspiro-feedstock.recipe_commit_cache]
+sha = "399a42d5e16ce5532302af509a048ce743071a4a"
+message = "Convert recipe to v1 format, update to 20261208, add wolfv as maintainer"
+date = "2026-12-20T11:39:52Z"
+author_login = "wolfv"
+author_name = "Wolf Vollprecht"
+author_email = "w.vollprecht@gmail.com"
 
 [feedstock_states.libspnav-feedstock]
 recipe_type = "meta_yaml"
@@ -95637,9 +96217,35 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 1008
 
 [feedstock_states.mcerp-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 4229
+
+[feedstock_states.mcerp-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T09:50:49Z"
+commit_sha = "759fb3fd493c08457e3b51c6aceb53c300a76d8f"
+
+[feedstock_states.mcerp-feedstock.recipe_commit_cache]
+sha = "759fb3fd493c08457e3b51c6aceb53c300a76d8f"
+message = """
+fix: build 1.1.1 with hatchling and convert to a v1 recipe
+
+Since 1.0 upstream builds with hatchling + hatch-vcs, so the old
+setuptools_scm host requirement left pip without a build backend and
+every version bump since 1.0.0 failed.
+
+- host: hatchling >=1.29.0, hatch-vcs (from pyproject build-system)
+- run: numpy, scipy only; matplotlib is an optional extra upstream
+  (`all`/`plot`), so matplotlib-base and the Xorg yum requirement go
+- requires_python >=3.10 matches the global python_min
+- apply CFEP-25 python_min pins and add pip_check
+- convert meta.yaml to recipe.yaml and build with rattler-build + pixi"""
+date = "2026-12-20T09:50:49Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.mcflow-py-feedstock]
 recipe_type = "meta_yaml"
@@ -109359,9 +109965,48 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 13389
 
 [feedstock_states.nss_wrapper-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 14831
+
+[feedstock_states.nss_wrapper-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T10:14:24Z"
+commit_sha = "95b226974c596fd0a36b9534b9f88fbcf12aa6a3"
+
+[feedstock_states.nss_wrapper-feedstock.recipe_commit_cache]
+sha = "95b226974c596fd0a36b9534b9f88fbcf12aa6a3"
+message = """
+feat: convert to a v1 recipe and add linux-aarch64
+
+Convert recipe/meta.yaml to a v1 recipe/recipe.yaml (crm convert, then
+cleaned up by hand) and build it with rattler-build, installing with pixi.
+
+Recipe:
+- Error on overlinking.
+- Replace `test -f lib/libnss_wrapper.so` with a functional test that
+  LD_PRELOADs the library with NSS_WRAPPER_PASSWD/NSS_WRAPPER_GROUP and
+  checks that python's pwd/grp modules resolve a user and group that only
+  exist in the wrapper files (and do not without the preload), plus a
+  strict package_contents check of the whole payload.
+- Deliberately no run_exports: libnss_wrapper is an LD_PRELOAD shim for
+  test harnesses. Nothing links against it, so a package that lists it
+  in host (e.g. to locate it through its CMake config or pkg-config file)
+  should not get a runtime pin from it.
+- Add the repository URL and bump the build number.
+
+conda-forge.yml:
+- conda_build_tool: rattler-build, conda_install_tool: pixi.
+- Add linux-aarch64, built natively on GitHub Actions arm runners.
+- Drop conda_build.pkg_format (rattler-build always writes .conda).
+
+Verified locally: lint clean, and a linux-aarch64 build in docker with
+all tests passing. linux-64 is left to CI."""
+date = "2026-12-20T10:14:24Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.nsync-feedstock]
 recipe_type = "meta_yaml"
@@ -109558,9 +110203,23 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 63685
 
 [feedstock_states.numactl-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 70607
+
+[feedstock_states.numactl-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T19:25:12Z"
+commit_sha = "24377275966ea9b6f3b53ac6578820b18d161a7f"
+
+[feedstock_states.numactl-feedstock.recipe_commit_cache]
+sha = "24377275966ea9b6f3b53ac6578820b18d161a7f"
+message = "feat: convert to a v1 recipe built with rattler-build and pixi"
+date = "2026-12-20T19:25:12Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.numba-cfunc-compiler-feedstock]
 recipe_type = "recipe_v1"
@@ -114233,9 +114892,38 @@ date = "2025-12-04T19:43:21Z"
 commit_sha = "0324e6ec49078d8bc278e3953b7461ab380af796"
 
 [feedstock_states.opensearch-py-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 132619
+
+[feedstock_states.opensearch-py-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T09:57:15Z"
+commit_sha = "ef3ce032b8589fb4858f432a94c80ee0acf130c6"
+
+[feedstock_states.opensearch-py-feedstock.recipe_commit_cache]
+sha = "ef3ce032b8589fb4858f432a94c80ee0acf130c6"
+message = """
+fix: update 3.2.0 dependencies and convert to a v1 recipe
+
+Bring the run requirements in line with upstream 3.2.0 metadata:
+- urllib3 >=1.26.19,<3,!=2.2.0,!=2.2.1 (was <2)
+- requests >=2.32.0, certifi >=2024.07.04
+- add events and opensearch-protobufs; drop six
+- requires_python >=3.10, covered by the global python_min
+
+Upstream pins opensearch-protobufs==1.2.0, which conda-forge does not
+have, while 3.2.0 never imports it (reserved for the future gRPC
+transport). A patch relaxes the pin to >=1.2.0,<2 so pip check stays
+meaningful.
+
+Also add setuptools to host, apply CFEP-25 python_min pins, and convert
+meta.yaml to recipe.yaml built with rattler-build + pixi."""
+date = "2026-12-20T09:57:15Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.opensees-feedstock]
 recipe_type = "meta_yaml"
@@ -125144,14 +125832,6 @@ contributors = ["jrothbaum"]
 date = "2026-12-19T18:53:04Z"
 commit_sha = "b3961de5e291bdc8fa496a0e4e17fead778e5fe7"
 
-[feedstock_states.polars-readstat-feedstock.recipe_commit_cache]
-sha = "b3961de5e291bdc8fa496a0e4e17fead778e5fe7"
-message = "Initial feedstock commit with conda-smithy 2026.12.19."
-date = "2026-12-19T18:53:04Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
-
 [feedstock_states.polars-st-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2025-11-02T02:34:19.010886963+00:00"
@@ -126694,9 +127374,49 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 1855
 
 [feedstock_states.prmon-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 68302
+
+[feedstock_states.prmon-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T10:26:28Z"
+commit_sha = "d369842f97e57248fcbde5b84577d9722cb405a2"
+
+[feedstock_states.prmon-feedstock.recipe_commit_cache]
+sha = "d369842f97e57248fcbde5b84577d9722cb405a2"
+message = """
+feat: convert to a v1 recipe and build linux-aarch64 natively on GitHub Actions
+
+Convert recipe/meta.yaml to a v1 recipe/recipe.yaml (crm convert, then
+cleaned up by hand) and build it with rattler-build, installing with pixi.
+
+Recipe:
+- Inline the package name.
+- Drop the cmake <4 pin; prmon requires CMake >=3.10, which CMake 4
+  still accepts, and the build was checked with CMake 4.5.
+- Ignore spdlog's run_exports: prmon links spdlog::spdlog_header_only, so
+  only libfmt is NEEDED at runtime and spdlog was an overdependency.
+- Error on both overlinking and overdepending.
+- Tests: run prmon with a 1 s interval over a short sleep and check that
+  the JSON summary and the time-series file contain the memory and CPU
+  metrics, plus a strict package_contents check of the whole payload.
+- Bump the build number.
+
+conda-forge.yml:
+- conda_build_tool: rattler-build, conda_install_tool: pixi.
+- Make the native linux-aarch64 build explicit and run it on GitHub
+  Actions arm runners. linux-ppc64le stays cross-compiled from linux-64.
+- Drop conda_build.pkg_format (rattler-build always writes .conda).
+
+Verified locally: lint clean, and a linux-aarch64 build in docker with
+all tests passing and run dependencies reduced to libgcc, libstdcxx and
+fmt. linux-64 and linux-ppc64le are left to CI."""
+date = "2026-12-20T10:26:28Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.probabilit-feedstock]
 recipe_type = "recipe_v1"
@@ -132275,7 +132995,7 @@ downloads = 136
 [feedstock_states.pyferret-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
-downloads = 129693
+downloads = 134593
 
 [feedstock_states.pyfes-feedstock]
 recipe_type = "recipe_v1"
@@ -143118,9 +143838,28 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 54411
 
 [feedstock_states.python-irodsclient-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 385385
+
+[feedstock_states.python-irodsclient-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T19:36:05Z"
+commit_sha = "c2782d31f1ac1982fa083d58607b69827e221d99"
+
+[feedstock_states.python-irodsclient-feedstock.recipe_commit_cache]
+sha = "c2782d31f1ac1982fa083d58607b69827e221d99"
+message = """
+feat: convert to a v1 recipe, build with rattler-build + pixi
+
+Converted with conda-recipe-manager, then the package name made literal and python_min pinned as python_min.*. conda-build-only pkg_format dropped from conda-forge.yml.
+
+3.3.0 requires jsonpointer and jsonpatch and no longer uses six, so the run requirements now follow pyproject.toml; the missing jsonpointer was what made pip check fail on CI."""
+date = "2026-12-20T19:36:05Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.python-ironicclient-feedstock]
 recipe_type = "meta_yaml"
@@ -143379,9 +144118,28 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 2305
 
 [feedstock_states.python-logging-rabbitmq-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 4265
+
+[feedstock_states.python-logging-rabbitmq-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T19:36:08Z"
+commit_sha = "aa2c7040d4ce4a3d4c5945d9f45b807a1d5363fd"
+
+[feedstock_states.python-logging-rabbitmq-feedstock.recipe_commit_cache]
+sha = "aa2c7040d4ce4a3d4c5945d9f45b807a1d5363fd"
+message = """
+feat: convert to a v1 recipe, build with rattler-build + pixi
+
+Converted with conda-recipe-manager, then the package name made literal, python_min pinned as python_min.*, and setuptools added to host as the build backend. conda-build-only pkg_format dropped from conda-forge.yml.
+
+meta.yaml had about.doc_url twice, which made it unparseable for the conda-forge linter; only the README link is kept as documentation, since pythonhosted.org no longer hosts the docs."""
+date = "2026-12-20T19:36:08Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.python-logstash-async-feedstock]
 recipe_type = "meta_yaml"
@@ -178657,9 +179415,23 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 7119
 
 [feedstock_states.scitokens-cpp-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 2743268
+
+[feedstock_states.scitokens-cpp-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["wolfv"]
+date = "2026-11-01T10:25:16Z"
+commit_sha = "0cb0225d71b8521ae4051a67027d0593687162a5"
+
+[feedstock_states.scitokens-cpp-feedstock.recipe_commit_cache]
+sha = "0cb0225d71b8521ae4051a67027d0593687162a5"
+message = "Migrate recipe to v1 and rattler-build"
+date = "2026-11-01T10:25:16Z"
+author_login = "wolfv"
+author_name = "Wolf Vollprecht"
+author_email = "w.vollprecht@gmail.com"
 
 [feedstock_states.scitokens-feedstock]
 recipe_type = "recipe_v1"
@@ -188964,9 +189736,29 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 6061
 
 [feedstock_states.srm-ifce-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 253389
+
+[feedstock_states.srm-ifce-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T19:24:01Z"
+commit_sha = "58cb275010ec83962d37e7ec6a03f490d370bad7"
+
+[feedstock_states.srm-ifce-feedstock.recipe_commit_cache]
+sha = "58cb275010ec83962d37e7ec6a03f490d370bad7"
+message = """
+feat: convert to a v1 recipe, build with rattler-build + pixi
+
+Convert recipe/meta.yaml to the v1 recipe.yaml format with
+conda-recipe-manager and build with rattler-build, installing with pixi.
+The pkg_format conda_build option is dropped as rattler-build always
+writes .conda v2 packages."""
+date = "2026-12-20T19:24:01Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.srs-language-server-feedstock]
 recipe_type = "recipe_v1"
@@ -194286,13 +195078,6 @@ contribution_type = "conversion"
 contributors = ["conda-forge-webservices[bot]"]
 date = "2026-12-19T21:34:43Z"
 commit_sha = "bd9c141592ec99a006cd89fbbc63f15c52f60b8e"
-
-[feedstock_states.term-image-feedstock.recipe_commit_cache]
-sha = "bd9c141592ec99a006cd89fbbc63f15c52f60b8e"
-message = "chore: convert recipe to v1 & -rendered with conda-smithy 2026.12.19 and conda-forge-pinning 2026.12.19.19.41.4"
-date = "2026-12-19T21:34:43Z"
-author_name = "conda-forge-webservices[bot]"
-author_email = "91080706+conda-forge-webservices[bot]@users.noreply.github.com"
 
 [feedstock_states.termcolor-cpp-feedstock]
 recipe_type = "meta_yaml"
@@ -203907,9 +204692,59 @@ last_changed = "2025-06-22T12:20:59.983799+00:00"
 downloads = 17496
 
 [feedstock_states.unicorn-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 49333
+
+[feedstock_states.unicorn-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-20T10:12:41Z"
+commit_sha = "d651b3f61ccfa1d6299cc27b20a55d80bb9e596d"
+
+[feedstock_states.unicorn-feedstock.recipe_commit_cache]
+sha = "d651b3f61ccfa1d6299cc27b20a55d80bb9e596d"
+message = """
+feat: convert to a v1 recipe, build with rattler-build + pixi
+
+Convert recipe/meta.yaml to recipe/recipe.yaml (crm convert + manual
+cleanup) and switch conda-forge.yml to conda_build_tool: rattler-build and
+conda_install_tool: pixi, dropping the conda-build-only pkg_format key.
+
+Structure: the unicorn output now configures, builds and installs the C
+library itself (build.sh / build.bat, the latter renamed from bld.bat), and
+python-unicorn builds the ctypes bindings against it per Python version, as
+before. This means the library is no longer rebuilt for every Python
+variant.
+
+Platforms: write identity build_platform mappings so linux-aarch64 and
+osx-arm64 are explicitly native, and move linux-aarch64 to GitHub Actions
+(ubuntu-24.04-arm). linux-ppc64le stays cross-compiled; osx-64 and win-64
+are unchanged.
+
+Recipe changes:
+- run_exports: the v0 top-level run_exports was never applied to the
+  unicorn output (published unicorn packages carry no run_exports). It is
+  now set on the unicorn output itself, keeping the original
+  max_pin='x.x.x' as upper_bound='x.x.x'.
+- unicorn: build.dynamic_linking.overlinking_behavior: error.
+- Stop shipping the 40+ MB legacy all-in-one libunicorn.a and skip building
+  the C test programs, which were never run or installed.
+- Fix the 0xbe7a maintainer handle, which YAML would otherwise read as an
+  integer.
+- Tests: package_contents for the library and headers (strict on unix),
+  pkg-config version check, and for python-unicorn an actual x86
+  emulation run through the bindings in addition to the import, pip check
+  and metadata version checks.
+- Bump the build number.
+
+Built and tested locally on osx-arm64 (rattler-build 0.76) and linux-aarch64
+(build-locally.py, rattler-build 0.81) for all Python variants; the other
+platforms are left to CI."""
+date = "2026-12-20T10:12:41Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.unicorn-fy-feedstock]
 recipe_type = "meta_yaml"
@@ -204401,9 +205236,26 @@ date = "2026-04-30T07:09:02Z"
 commit_sha = "fb9ff1791da2a680290f1da578e2c52131554441"
 
 [feedstock_states.unzip-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 1877497
+
+[feedstock_states.unzip-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["mgorny"]
+date = "2026-09-11T15:29:38Z"
+commit_sha = "b2237865beffdeeccb116e7e34b999068a030ca4"
+
+[feedstock_states.unzip-feedstock.recipe_commit_cache]
+sha = "b2237865beffdeeccb116e7e34b999068a030ca4"
+message = """
+Convert to the v1 recipe format
+
+Signed-off-by: Michał Górny <mgorny@gentoo.org>"""
+date = "2026-09-11T15:29:38Z"
+author_login = "mgorny"
+author_name = "Michał Górny"
+author_email = "mgorny@gentoo.org"
 
 [feedstock_states.unzip-http-feedstock]
 recipe_type = "meta_yaml"
@@ -207207,14 +208059,74 @@ date = "2026-04-27T11:19:38Z"
 commit_sha = "03286fb7a59237d08f1d245e0ec3f2ca6c28e982"
 
 [feedstock_states.voms-clients-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 7003
 
+[feedstock_states.voms-clients-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-01T08:45:06Z"
+commit_sha = "267585bcb2e9ca126b71e6f28c123ce9445a5809"
+
+[feedstock_states.voms-clients-feedstock.recipe_commit_cache]
+sha = "267585bcb2e9ca126b71e6f28c123ce9445a5809"
+message = """
+Convert to a v1 noarch: generic recipe and add a functional test
+
+- Convert meta.yaml to recipe.yaml and build with rattler-build + pixi.
+- The package is only jars plus bash launchers, so make it
+  noarch: generic (with __unix, since the launchers are bash). This also
+  makes it installable on linux-aarch64 and osx-arm64.
+- Drop openssl: neither the launchers nor the Java code use it (crypto
+  comes from the bundled Bouncy Castle jars). Move openjdk from host to
+  build, where maven needs it.
+- Remove bld.bat, which was dead code since windows was skipped.
+- Replace the --help tests with creating a proxy from a certificate
+  issued by a throwaway CA, inspecting it with voms-proxy-info and
+  removing it with voms-proxy-destroy, plus a strict package_contents
+  check.
+
+Built and tested locally on linux-64."""
+date = "2026-12-01T08:45:06Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
+
 [feedstock_states.voms-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-21T08:14:58.916270670+00:00"
 downloads = 308594
+
+[feedstock_states.voms-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["chrisburr"]
+date = "2026-12-01T08:42:38Z"
+commit_sha = "e67b57cae808c4efe879243fb46f392b26736731"
+
+[feedstock_states.voms-feedstock.recipe_commit_cache]
+sha = "e67b57cae808c4efe879243fb46f392b26736731"
+message = """
+Convert to a v1 recipe and strengthen tests
+
+- Convert meta.yaml to recipe.yaml and build with rattler-build + pixi.
+- Add the C compiler explicitly (upstream has C sources) and switch
+  pkg-config to pkgconf per the linter.
+- Drop zlib and LIBS=-lz: nothing in voms uses zlib directly (it is only
+  needed by libgsoapssl++, which carries its own dependency), so the run
+  dependency was flagged as overdepending.
+- Configure with --disable-static so libvomsapi.a is no longer shipped.
+- Replace the --help tests with a functional one: issue a proxy with a
+  fake VOMS AC signed by a throwaway CA and verify the chain and AC
+  signature with voms-proxy-info/voms-verify, then destroy it.
+- Add a strict package_contents check and make overlinking/overdepending
+  errors.
+
+Built and tested locally on linux-64; other platforms are left to CI."""
+date = "2026-12-01T08:42:38Z"
+author_login = "chrisburr"
+author_name = "Chris Burr"
+author_email = "christopher.burr@cern.ch"
 
 [feedstock_states.voms-lsc-feedstock]
 recipe_type = "recipe_v1"
@@ -216348,11 +217260,6 @@ downloads = 159562402
 recipe_type = "meta_yaml"
 
 [[top_unconverted_by_downloads]]
-name = "krb5-feedstock"
-downloads = 147840849
-recipe_type = "meta_yaml"
-
-[[top_unconverted_by_downloads]]
 name = "libssh2-feedstock"
 downloads = 147011222
 recipe_type = "meta_yaml"
@@ -216430,11 +217337,6 @@ recipe_type = "meta_yaml"
 [[top_unconverted_by_downloads]]
 name = "libwebp-base-feedstock"
 downloads = 104988451
-recipe_type = "meta_yaml"
-
-[[top_unconverted_by_downloads]]
-name = "keyutils-feedstock"
-downloads = 104770116
 recipe_type = "meta_yaml"
 
 [[top_unconverted_by_downloads]]
@@ -216535,4 +217437,14 @@ recipe_type = "meta_yaml"
 [[top_unconverted_by_downloads]]
 name = "ptyprocess-feedstock"
 downloads = 57765783
+recipe_type = "meta_yaml"
+
+[[top_unconverted_by_downloads]]
+name = "decorator-feedstock"
+downloads = 56653758
+recipe_type = "meta_yaml"
+
+[[top_unconverted_by_downloads]]
+name = "glog-feedstock"
+downloads = 56143061
 recipe_type = "meta_yaml"
