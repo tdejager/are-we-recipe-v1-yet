@@ -1,8 +1,8 @@
-total_feedstocks = 31034
-recipe_v1_count = 10109
-meta_yaml_count = 20925
+total_feedstocks = 31037
+recipe_v1_count = 10114
+meta_yaml_count = 20923
 unknown_count = 0
-last_updated = "2026-12-26T08:02:23.100637241+00:00"
+last_updated = "2026-12-27T08:03:22.002465980+00:00"
 
 [feedstock_states."$c_stdlib_stub-feedstock"]
 recipe_type = "meta_yaml"
@@ -22235,6 +22235,24 @@ contribution_type = "new_feedstock"
 contributors = ["biotungsten"]
 date = "2026-08-10T22:50:11Z"
 commit_sha = "77184b116f46c6e0392c71057dae874268af2d17"
+
+[feedstock_states.chematic-feedstock]
+recipe_type = "recipe_v1"
+last_changed = "2026-12-27T08:03:15.006793258+00:00"
+
+[feedstock_states.chematic-feedstock.attribution]
+contribution_type = "new_feedstock"
+contributors = ["kent-tokyo"]
+date = "2026-12-26T14:15:01Z"
+commit_sha = "d9d5558a356f8a016a304c8588d278810378652f"
+
+[feedstock_states.chematic-feedstock.recipe_commit_cache]
+sha = "d9d5558a356f8a016a304c8588d278810378652f"
+message = "Initial feedstock commit with conda-smithy 2026.12.22."
+date = "2026-12-26T14:15:01Z"
+author_login = "conda-forge-admin"
+author_name = "conda-forge-admin"
+author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.chembl_structure_pipeline-feedstock]
 recipe_type = "recipe_v1"
@@ -64348,9 +64366,40 @@ date = "2025-02-28T17:51:37Z"
 commit_sha = "cc07d99e92519e8b2f24231ec6551bc0713cc49e"
 
 [feedstock_states.graphviz-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-27T08:03:15.006793258+00:00"
 downloads = 9952848
+
+[feedstock_states.graphviz-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["Tobias-Fischer"]
+date = "2026-11-22T08:27:05Z"
+commit_sha = "cfc334f9327d779978174ea3b97ab7392aea1a9e"
+
+[feedstock_states.graphviz-feedstock.recipe_commit_cache]
+sha = "cfc334f9327d779978174ea3b97ab7392aea1a9e"
+message = """
+Convert to recipe.yaml (v1), graphviz 15.0.0, CMake build on all platforms
+
+- recipe v1 (rattler-build, pixi), based on #153
+- CMake on Linux and macOS as on Windows (following #141), with the same features as the
+  autotools build (cairo/pango, gd, gdk, gdk-pixbuf, rsvg, webp, gts, expat, zlib, ltdl,
+  quartz on macOS)
+- native linux-aarch64 and osx-arm64 builds; the plugin configuration (lib/graphviz/config8)
+  is generated at build time, so environments created without post-link scripts (pixi) work;
+  cross-compiled linux-ppc64le keeps the post-link script
+- macOS: plugins are installed as @rpath/libgvplugin_*.dylib, and gvpack links one directly:
+  add @loader_path and @loader_path/../lib/graphviz rpaths ($ORIGIN/../lib/graphviz on Linux)
+- libltdl (has run_exports) instead of libtool; libxml2-devel only for pkg-config
+  (librsvg-2.0.pc lists libxml-2.0 in Requires.private) instead of editing librsvg's .pc file
+- package_contents tests; the script tests use the packaged plugin configuration
+- graphviz 15 no longer has diffimg
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"""
+date = "2026-11-22T08:27:05Z"
+author_login = "Tobias-Fischer"
+author_name = "Tobias Fischer"
+author_email = "info@tobiasfischer.info"
 
 [feedstock_states.graphviz2drawio-feedstock]
 recipe_type = "recipe_v1"
@@ -107926,6 +107975,24 @@ contributors = ["synapticarbors"]
 date = "2026-02-25T11:19:56Z"
 commit_sha = "4dc2ebbf4b5cc3dcf4c95e0522aea523c777f840"
 
+[feedstock_states.ngcpp_proxy-feedstock]
+recipe_type = "recipe_v1"
+last_changed = "2026-12-27T08:03:15.006793258+00:00"
+
+[feedstock_states.ngcpp_proxy-feedstock.attribution]
+contribution_type = "new_feedstock"
+contributors = ["c8ef"]
+date = "2026-12-26T10:03:44Z"
+commit_sha = "ba5e9f3cb21da73947a2cc1669fb025fb332a0ea"
+
+[feedstock_states.ngcpp_proxy-feedstock.recipe_commit_cache]
+sha = "ba5e9f3cb21da73947a2cc1669fb025fb332a0ea"
+message = "Initial feedstock commit with conda-smithy 2026.12.22."
+date = "2026-12-26T10:03:44Z"
+author_login = "conda-forge-admin"
+author_name = "conda-forge-admin"
+author_email = "chrisburr73+conda-forge-admin@gmail.com"
+
 [feedstock_states.ngff_zarr-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2026-03-19T03:06:41.513174077+00:00"
@@ -111600,6 +111667,24 @@ contributors = ["arjxn-py"]
 date = "2026-01-16T16:58:33Z"
 commit_sha = "f28d60f14cc32a968172963068ee1f384a8bb833"
 
+[feedstock_states.octave-dynare-feedstock]
+recipe_type = "recipe_v1"
+last_changed = "2026-12-27T08:03:15.006793258+00:00"
+
+[feedstock_states.octave-dynare-feedstock.attribution]
+contribution_type = "new_feedstock"
+contributors = ["SylvainCorlay"]
+date = "2026-12-26T22:23:24Z"
+commit_sha = "7f4b0fc5b66dbe70eec44bc34068c8a39b2a25a1"
+
+[feedstock_states.octave-dynare-feedstock.recipe_commit_cache]
+sha = "7f4b0fc5b66dbe70eec44bc34068c8a39b2a25a1"
+message = "Initial feedstock commit with conda-smithy 2026.12.22."
+date = "2026-12-26T22:23:24Z"
+author_login = "conda-forge-admin"
+author_name = "conda-forge-admin"
+author_email = "chrisburr73+conda-forge-admin@gmail.com"
+
 [feedstock_states.octave-feedstock]
 recipe_type = "recipe_v1"
 last_changed = "2026-03-21T02:58:15.913434449+00:00"
@@ -111691,14 +111776,6 @@ contributors = [
 ]
 date = "2026-12-25T08:43:48Z"
 commit_sha = "b7486d9c783b4cf40a222000598161afb104d364"
-
-[feedstock_states.octave-optim-feedstock.recipe_commit_cache]
-sha = "b7486d9c783b4cf40a222000598161afb104d364"
-message = "Initial feedstock commit with conda-smithy 2026.12.22."
-date = "2026-12-25T08:43:48Z"
-author_login = "conda-forge-admin"
-author_name = "conda-forge-admin"
-author_email = "chrisburr73+conda-forge-admin@gmail.com"
 
 [feedstock_states.octave-signal-feedstock]
 recipe_type = "recipe_v1"
@@ -126276,7 +126353,7 @@ commit_sha = "6112c2e72d649338afc8056599ee3d47e4ade6e3"
 [feedstock_states.pot-feedstock]
 recipe_type = "meta_yaml"
 last_changed = "2025-06-22T12:20:59.983799+00:00"
-downloads = 126708
+downloads = 130057
 
 [feedstock_states.potentials-feedstock]
 recipe_type = "recipe_v1"
@@ -184826,9 +184903,23 @@ date = "2025-04-28T19:48:36Z"
 commit_sha = "8b9dcfcd4f084f36d48f7e74e0cc5b9c918cc4c9"
 
 [feedstock_states.snowflake-id-feedstock]
-recipe_type = "meta_yaml"
-last_changed = "2025-06-22T12:20:59.983799+00:00"
+recipe_type = "recipe_v1"
+last_changed = "2026-12-27T08:03:15.006793258+00:00"
 downloads = 24667
+
+[feedstock_states.snowflake-id-feedstock.attribution]
+contribution_type = "conversion"
+contributors = ["m-rossi"]
+date = "2026-12-26T18:55:47Z"
+commit_sha = "a861fec90c59491a223887f02dc8d3adc34327d3"
+
+[feedstock_states.snowflake-id-feedstock.recipe_commit_cache]
+sha = "a861fec90c59491a223887f02dc8d3adc34327d3"
+message = "Migrate to v1-recipe"
+date = "2026-12-26T18:55:47Z"
+author_login = "m-rossi"
+author_name = "Marco Rossi"
+author_email = "developer@marco-rossi.com"
 
 [feedstock_states.snowflake-ingest-feedstock]
 recipe_type = "meta_yaml"
@@ -192546,14 +192637,6 @@ contribution_type = "conversion"
 contributors = ["jorgensd"]
 date = "2026-12-24T14:12:42Z"
 commit_sha = "b87e76382e9ea1d384c4796dfe2c7eac8a17e047"
-
-[feedstock_states.svmtk-feedstock.recipe_commit_cache]
-sha = "b87e76382e9ea1d384c4796dfe2c7eac8a17e047"
-message = "Refactor svmtk feedstock to use latest release"
-date = "2026-12-24T14:12:42Z"
-author_login = "jorgensd"
-author_name = "Jorgen Schartum Dokken"
-author_email = "dokken@simula.no"
 
 [feedstock_states.svt-av1-feedstock]
 recipe_type = "meta_yaml"
